@@ -178,7 +178,6 @@ Once external changes have been detected, the status bar will notify you of that
 Pressing that orange icon will let you quickly preview the external changes, and accept them if you wish. Accepted external changes still display a merge icon in the margin, but now a green one. If you don't accept external changes, you'll overwrite them. The main logic of the menu doesn't change. Once you click the save button, everything that is displayed will be saved as you see it. Being able to accept external changes is just a nice feature to avoid stepping on other player's or your own changes.
 
 ## Confirmation dialogs
-![Confirm save](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/confirm_save.png)
 ![Confirm discard](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/confirm_discard.png)
 
 All irreversible actions (and some reversible ones) will prompt you with a confirmation dialog so you don't have to experience sour surprises.
@@ -200,4 +199,4 @@ The entire UI is completely accessible with the keyboard. If there's any single 
 Many UI components display useful tooltips if you hover them, sometimes hinting at key shortcuts and related features, so a great idea is moving your mouse everywhere to see the tips you find. However, as some tips may get in the way once you know of them, you can hide some by unchecking the `Show UI tips` in the Controls dialog, which only affects tooltips for common controls that get in the way of UI visibility.
 
 ## Even moar
-If you're still feeling hungry, you may want to check out the guide for config commands.
+If you're still feeling hungry, you may want to check out the guide for [[config commands|Config Commands]].
