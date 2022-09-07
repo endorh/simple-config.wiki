@@ -71,6 +71,8 @@ To set up different permissions, the Simple Config mod supports a role based rul
 The common configuration is also where Simple Config allows you to configure which mods it should provide (or replace) config menus and commands.
 For server config commands to work for mods not using the Simple Config API, they must be enabled in Simple Config's common config for the server.
 
+By default, Simple Config will provide config menus to all mods lacking one. You should only need to change this if a certain mod appears to be incompatible with Simple Config. If you find any mod incompatibilities, please report them at the [issue tracker](https://github.com/endorh/simpleconfig/issues).
+
 ## Preset toolbar
 ![Preset toolbar](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/preset_toolbar.png)
 
@@ -199,7 +201,7 @@ Dropdown boxes let you search by typing just the initials of the item you're loo
 
 There are many hidden shortcuts for common actions (or not really hidden, just check the Controls dialog, you'll thank me). For example, did you know you can save colors in the color picker palette by using `Right Click`? Or sort list and map entries with `Ctrl + Alt + Up/Down`?
 
-The entire UI is completely accessible with the keyboard. If there's any single action that requires you to use your mouse, please report it as a bug, because it is an accessibility issue.
+The entire UI is completely accessible with the keyboard. If there's any single action that requires you to use your mouse, please report it as an accessibility bug at the [issue tracker](https://github.com/endorh/simpleconfig/issues).
 
 Many UI components display useful tooltips if you hover them, sometimes hinting at key shortcuts and related features, so a great idea is moving your mouse everywhere to see the tips you find. However, as some tips may get in the way once you know of them, you can hide some by unchecking the `Show UI tips` in the Controls dialog, which only affects tooltips for common controls that get in the way of UI visibility.
 
