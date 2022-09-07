@@ -1,5 +1,3 @@
-# Config Menus
-
 Config menus can be accessed from the mod list.
 It is recommended you use [Catalogue](https://github.com/MrCrayfish/Catalogue) in addition to this mod, as it provides a better interface for the mod list.
 
