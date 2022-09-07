@@ -18,6 +18,21 @@ The config menus consist of a single screen with a main list of entries spanning
 In order to fit everything in a single screen, the menu makes use of tabs to switch between config types and their categories (Navigation bar).
 Using a single screen has some benefits, like global undo history for the whole menu, until you save or discard those changes.
 
+* Toolbars
+  * [Search Bar](#search-bar)
+  * [Action Toolbar](#action-toolbar)
+  * [Navigation toolbar](#navigation-toolbar) and about config types
+  * [Preset Toolbar](#preset-toolbar)
+* Editing Entries
+  * [Selecting Entries](#selecting-entries)
+  * [Errors](#edited-entries-and-errors)
+* [Config Hotkeys](#config-hotkeys)
+  * [Hotkey Menu](#hotkey-menu)
+  * [Advanced Hotkey Settings](#advanced-hotkey-settings)
+* [External/Remote Change Detection](#external-and-remote-change-detection)
+* [Confirmation Dialogs](#confirmation-dialogs)
+* [Moar](#moar)
+
 ## Search Bar
 Another benefit of having a single screen menu is being able to search in all categories at once by using the search bar.
 
@@ -100,7 +115,7 @@ If you can't find a way to fix a specific error, usually pressing the reset butt
 Alternatively, another way to probably get back onto a non error state for the entry is holding the `Alt` key, which will turn the reset button into a restore button, to discard all changes made to that entry, which is similar to undoing everything, but just for that entry.
 
 ## Config Hotkeys
-Remember config presets? Simple Config supports an even faster way to apply changes to your configuration, without even opening any menu.
+Remember [config presets](#preset-toolbar)? Simple Config supports an even faster way to apply changes to your configuration, without even opening any menu.
 
 By holding the `Ctrl` key, the reset buttons to the right of all entries will turn into hotkey buttons.
 
