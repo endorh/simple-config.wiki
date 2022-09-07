@@ -43,7 +43,7 @@ The search bar can be opened by pressing `Ctrl + F`, as you probably expect, and
 ## Action toolbar
 ![Action toolbar](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/action_toolbar.png)
 
-To the right of the search button is the file edit button, which will let you open the local config file in your preferred editor. If you're the kind of person who prefers editing a text file rather than using a menu, you may be interested in the config commands instead.
+To the right of the search button is the file edit button, which will let you open the local [[config file|Config Files]] in your preferred editor. If you're the kind of person who prefers editing a text file rather than using a menu, you may be interested in the [[config commands|Config Commands]] instead.
 
 The undo/redo buttons work as you'd expect, but you may also use `Ctrl+Z` and `Ctrl+Y` (customizable) instead. In fact, most of the actions have associated keyboard shortcuts you can conveniently find in the Controls dialog found at the bottom right corner of the menu.
 
