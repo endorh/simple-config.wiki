@@ -48,3 +48,12 @@ Just like the `/config get` command, it will accept a path to an entry. The only
 The config edit command is just a convenient way to open the [[config menu|Config Menus]] of a specific mod. This way you only need to type its name, rather than searching for it in the mod list. If you edit a certain mod often, you may be interested in setting a config hotkey to open its config menu, within the client configuration for the Simple Config mod, under the `Hotkeys` category.
 
 ![Config edit command](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/command_edit.png)
+
+***
+
+## Missing commands
+By default, Simple Config provides config commands to all mods using Forge's config system. However, this may be disabled in Simple Config's common config, both in your client and in the server.
+
+In addition, if you're playing below Minecraft 1.18, config commands will only allow you to interact with server (and server-common) configs, and the `/config edit` command won't be available. This is because **client-side commands weren't added until Minecraft 1.18**.
+
+Server config commands are only available in modded servers, while client config commands are always available, as long as you're playing on 1.18+.
