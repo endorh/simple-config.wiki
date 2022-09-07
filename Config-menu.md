@@ -48,7 +48,7 @@ Presets saved in the server will appear besides local presets in the dropdown, u
 
 A great feature of config menus is selecting config entries, by using the checkboxes that appear in the left margin as you hover them.
 
-Once you have selected at least one entry, the top bar of the menu changes, and the selection toolbar appears. In exchange, you lose the ability switch config types while selecting entries, since selections cannot span across config types. They can span across categories within the same type though.
+Once you have selected at least one entry, the top bar of the menu changes, and the selection toolbar appears. In exchange, you'll lose the ability to switch config types while selecting entries, since selections cannot span across config types. They can span across categories within the same type, though.
 
 Using the selection toolbar, you may apply certain actions to all selected entries at once, but there's more! If you save a config preset while a selection is active, the preset will only include those entries! This means, loading the preset will only alter the entries that were selected when it was saved.
 
@@ -68,9 +68,11 @@ As you edit some entries, you'll notice that edited entries and their parents ha
 
 Additionally, some entries can report errors if you introduce invalid values. What is an invalid value for an entry is up to the mods themselves, but often the error report will include some helpful message to explain why the value is not valid.
 
-You cannot save your changes as long as you have any unsolved error. To clearly state this fact, the menu will disable the save button and display the status bar right on top of it in bright glowing red to prompt you to fix them.
+You cannot save your changes as long as you have any unsolved error. To clearly state this fact, the menu will disable the save button and display the status bar right on top of it, in bright glowing red to prompt you to fix them.
 
 While annoying, this status bar is there to help you locate the pending errors in your config. Clicking it will quickly navigate to the next error (or previous if holding shift) (there are also keyboard shortcuts). Additionally, the ellipsis button at the right of the bar will let you open a dialog containing the list of all errors in the menu, which you can click to navigate to them.
+
+***
 
 If you can't find a way to fix a specific error, usually pressing the reset button at the right of the entry will most likely fix the error (if it doesn't it's a bug of the mod you're editing). Don't worry about resetting the value, since you can easily undo this, just as any action.
 
@@ -85,15 +87,17 @@ Clicking any of them will create a new config hotkey, and enter the hotkey edit 
 
 ![Hotkey edit mode](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/edit_hotkey.png)
 
-While editing a config hotkey, the top and bottom bars of the menu will turn blueish. Additionally, the preset button will be replaced with a hotkey button to assign the edited hotkey, and the screen title will become editable, holding the hotkey name.
+While editing a config hotkey, the top and bottom bars of the menu will turn blueish. Additionally, the preset button will be replaced by a hotkey button to assign the edited hotkey, and the screen title will become editable, holding the hotkey name.
 
 The save button will be replaced with a button to save the hotkey. If you cancel instead, the hotkey won't be saved, and you'll return to the normal editing mode.
 
 While editing a hotkey, you'll be able to assign hotkey actions to any number of entries. All these actions will take place when the hotkey is triggered.
 
-By hotkey actions we refer to assigning values to the entries, most of the time. Some entry types support advanced hotkey actions, such as adding a number to the value, toggling a switch or cycling through available options using a given step.
+***
 
-You may have also noticed that once you save a hotkey, the entries it affects aren't displayed any different, and you will be able to assign more hotkeys to them. In general, you can have any amount of hotkeys affecting a config entry, and a hotkey may affect any amount of config entries.
+By hotkey actions we refer to assigning values to the entries, at least most of the time. Some entry types support advanced hotkey actions, such as adding a number to the value, toggling a switch or cycling through available options using a given step.
+
+You may have also noticed that once you save a hotkey, the entries it affects aren't displayed any different, and you will be able to assign more hotkeys to them. In general, you can have any amount of hotkeys affecting a single config entry, and a single hotkey may affect any amount of config entries.
 
 While this is a great benefit, it means you can't just have a dedicated button beside each entry to edit its hotkey. Instead, to edit existing hotkeys, you can use the much more powerful Hotkey menu, which is opened using the top right corner button.
 
@@ -102,7 +106,7 @@ While this is a great benefit, it means you can't just have a dedicated button b
 
 Within the hotkey menu, config hotkeys can be organized into a tree. The top left controls let you create and remove hotkeys and hotkey groups without leaving the menu.
 
-Hotkey groups are great! Not only let you organize your hotkeys better, perhaps labeling them by mod (because yes, config hotkeys can affect more than one mod, so they are all accessible from the same menu), but they also can be easily enabled and disabled. You may even assign a hotkey to toggle a hotkey group!
+Hotkey groups are great! Not only do they let you organize your hotkeys better, perhaps labeling them by mod (because yes, config hotkeys can affect more than one mod, so they are all accessible from the same menu), but they also can be easily enabled and disabled. You may even assign a hotkey to toggle a hotkey group!
 
 To organize your hotkeys within the tree, just drag and drop them. You may even select multiple hotkeys and groups with `Shift/Ctrl + Click/Up/Down/Space` (as you would in the file explorer), and drag them all together, or delete them all.
 
@@ -118,7 +122,7 @@ You may have noticed the weird-looking and very saturated buttons besides hotkey
 
 ![Advanced hotkey settings dialog](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/advanced_hotkey_options.png)
 
-These options are related to how is the hotkey detected, and let you create complex key mappings, for example having hotkeys trigger on release of their keys, but only if no other hotkeys where triggered by the whole combination.
+These options are related to how is the hotkey detected, and let you create complex key mappings, for example having hotkeys trigger on release of their keys, but only if no other hotkeys were triggered by the whole combination.
 
 These features were inspired on the great [MaLiLib](https://github.com/maruohon/malilib/wiki/hotkeys_user)'s hotkey system, for Fabric. If you've ever used [MiniHUD](https://github.com/maruohon/minihud), [Litematica](https://github.com/maruohon/litematica), or similar mods using MaLiLib, you'll probably be already used to this kind of hotkeys.
 
@@ -147,3 +151,6 @@ There are many hidden shortcuts for common actions (or not really hidden, just c
 The entire UI is completely accessible with the keyboard. If there's any single action that requires you to use your mouse, please report it as a bug, because it is an accessibility issue.
 
 Many UI components display useful tooltips if you hover them, sometimes hinting at key shortcuts and related features, so a great idea is moving your mouse everywhere to see the tips you find. However, as some tips may get in the way once you know of them, you can hide some by unchecking the `Show UI tips` in the Controls dialog, which only affects tooltips for common controls that get in the way of UI visibility.
+
+## Even moar
+If you're still feeling hungry, you may want to check out the guide for config commands.
