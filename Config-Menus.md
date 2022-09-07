@@ -66,6 +66,11 @@ By default, all operators with permission level 2 or higher will be able to edit
 
 To set up different permissions, the Simple Config mod supports a role based rule system, which you can configure in its own server config. Create roles and assign players to them, and then set up rules allowing or denying different permissions for each role and mod. You may also create mod groups to help organize your rules. However, unless your server has such a finely grained operator hierarchy, the default rules are probably enough for you.
 
+***
+
+The common configuration is also where Simple Config allows you to configure which mods it should provide (or replace) config menus and commands.
+For server config commands to work for mods not using the Simple Config API, they must be enabled in Simple Config's common config for the server.
+
 ## Preset toolbar
 ![Preset toolbar](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/preset_toolbar.png)
 
