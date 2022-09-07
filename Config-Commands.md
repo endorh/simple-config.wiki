@@ -1,12 +1,12 @@
-Besides config menus, Simple Config also allows players to modify the configuration of mods through commands.
+Besides [[config menus|Config Menus]], Simple Config also allows players to modify the configuration of mods through commands.
 It also allows other mods to name their own alias for their configuration command, but you can configure all mods using the global `/config` command.
 
-Minecraft Forge already defines a `/config showfile` command which simply reports the path of the config file for a given mod.
+Minecraft Forge already defines a `/config showfile` command which simply reports the path of the [[config file|Config Files]] for a given mod.
 Simple Config adds 4 additional subcommands to the `/config` command:
 * [`/config get`](#config-get) Get a configuration value
 * [`/config set`](#config-set) Set a configuration value
 * [`/config reset`](#config-reset) Reset a configuration value or group of values
-* [`/config edit`](#config-edit) Open the config menu for a mod, so you don't need to find it in the mod list
+* [`/config edit`](#config-edit) Open the [[config menu|Config Menus]] for a mod, so you don't need to find it in the mod list
 
 ![Config command](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/command_config.png)
 
@@ -45,6 +45,6 @@ While the `/config set` command will suggest you the default and current value f
 Just like the `/config get` command, it will accept a path to an entry. The only difference is it will also accept paths to entry groups, so you can reset many entries at once.
 
 ## `/config edit`
-The config edit command is just a convenient way to open the config menu of a specific mod. This way you only need to type its name, rather than searching for it in the mod list. If you edit a certain mod often, you may be interested in setting a config hotkey to open its config menu, within the client configuration for the Simple Config mod, under the `Hotkeys` category.
+The config edit command is just a convenient way to open the [[config menu|Config Menus]] of a specific mod. This way you only need to type its name, rather than searching for it in the mod list. If you edit a certain mod often, you may be interested in setting a config hotkey to open its config menu, within the client configuration for the Simple Config mod, under the `Hotkeys` category.
 
 ![Config edit command](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/command_edit.png)
