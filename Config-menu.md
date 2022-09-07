@@ -32,6 +32,25 @@ To the right of the search button is the file edit button, which will let you op
 
 The undo/redo buttons work as you'd expect, but you may also use `Ctrl+Z` and `Ctrl+Y` (customizable) instead. In fact, most of the actions have associated keyboard shortcuts you can conveniently find in the Controls dialog found at the bottom right corner of the menu.
 
+## Navigation toolbar
+![Navigation toolbar](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/navigation_toolbar.png)
+
+Minecraft Forge supports 3 types of configuration files:
+* **Client configuration**, for your local Minecraft game (called client), specific to each player. The configuration files are stored under the `config` folder of your Minecraft installation/profile folder.
+* **Server configuration**, specific to each server. Configuration files are stored in the server's `serverconfig` folder.
+While this configuration is specific to the server, clients may need it to display things properly, so all players logged in a server receive the same copy of this file. (Singleplayer worlds are also technically servers, just running on your own game altogether, so they have server configuration)
+* **Common configuration**, which is specific to each player, and also to each server. This is the weird one, which everyone has but may be different for players and the server.
+
+Simple Config menus let every player edit their own **client** and **common** configuration at any moment. Additionally, if authorized, certain players can also edit the **server** and **common** configuration of a server when logged in said server. By default, unauthorized players will be able to see the server configuration on the menu as read-only, but it is possible to hide it (for cosmetic purposes only, players still receive the server config).
+
+In singleplayer worlds you can also edit the server configuration, unless you specifically unauthorize yourself, which doesn't mean much, considering you will still be able to edit the config file directly. Singleplayer worlds use the same common configuration as your client.
+
+***
+
+By default, all operators with permission level 2 or higher will be able to edit server configs for all mods. Additionally, top level operators (level 4) are always able to edit server configs for all mods. The server owner is always able to edit the files directly as well.
+
+To set up different permissions, the Simple Config mod supports a role based rule system, which you can configure in its own server config. Create roles and assign players to them, and then set up rules allowing or denying different permissions for each role and mod. You may also create mod groups to help organize your rules. However, unless your server has such a finely grained operator hierarchy, the default rules are probably enough for you.
+
 ## Preset toolbar
 ![Preset toolbar](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/preset_toolbar.png)
 
@@ -74,8 +93,10 @@ While annoying, this status bar is there to help you locate the pending errors i
 
 ***
 
+![Reset button](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/reset.png)
 If you can't find a way to fix a specific error, usually pressing the reset button at the right of the entry will most likely fix the error (if it doesn't it's a bug of the mod you're editing). Don't worry about resetting the value, since you can easily undo this, just as any action.
 
+![Restore button](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/restore.png)
 Alternatively, another way to probably get back onto a non error state for the entry is holding the `Alt` key, which will turn the reset button into a restore button, to discard all changes made to that entry, which is similar to undoing everything, but just for that entry.
 
 ## Config Hotkeys
@@ -141,8 +162,19 @@ Once external changes have been detected, the status bar will notify you of that
 
 Pressing that orange icon will let you quickly preview the external changes, and accept them if you wish. Accepted external changes still display a merge icon in the margin, but now a green one. If you don't accept external changes, you'll overwrite them. The main logic of the menu doesn't change. Once you click the save button, everything that is displayed will be saved as you see it. Being able to accept external changes is just a nice feature to avoid stepping on other player's or your own changes.
 
+## Confirmation dialogs
+![Confirm save](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/confirm_save.png)
+![Confirm discard](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/confirm_discard.png)
+
+All irreversible actions (and some reversible ones) will prompt you with a confirmation dialog so you don't have to experience sour surprises.
+However, if you're an experienced user and the confirmations get in your way, it's possible to disable each of them individually.
+
+If you want to reenable a dialog you disabled with its own checkbox, you may find the actual setting for it in the client config of the Simple Config mod, which also may contain other settings of interest for you.
+
+Some dialogs, such as the confirmation dialogs for saving/overwriting/deleting presets can only be disabled for the current session.
+
 ## Moar
-Simple Config has many small useful features hidden in its menus. Some controls let you drag the mouse over multiple rows to broadcast actions. Lists and maps let you sort entries by dragging them with `Middle Click` (or `Alt + Left Click`). Holding modifier keys can affect the behaviour of some buttons, such as cycling backwards in option buttons.
+Simple Config has many small useful features hidden in its menus. Some controls let you drag the mouse over multiple rows to broadcast actions. Lists and maps let you sort entries by dragging them with `Middle Click` (or `Alt + Left Click`). Holding modifier keys or using the right and middle clicks can affect the behavior of some buttons, such as cycling backwards in option buttons.
 
 Dropdown boxes let you search by typing just the initials of the item you're looking for (if it has multiple words), text controls let you drag your mouse to select text (yes, you're still playing Minecraft, don't be afraid!), and the word selecting rules are actually useful (basically the same as in IntelliJ). There's also syntax highlighting and basic typing assistance (insert/skip/delete paired delimiters) for RegExp and SNBT text controls.
 
