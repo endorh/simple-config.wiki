@@ -10,7 +10,7 @@ def simpleConfigApiVersion = "1.0.0",
     simpleConfigVersion = "1.0.+"
 repositories {
     maven {
-        url = uri("https://maven.pkg.github.com/endorh/simpleconfig")
+        url = uri("https://maven.pkg.github.com/endorh/simple-config")
         name = "SimpleConfig"
     }
 }
@@ -27,7 +27,7 @@ val mcVersion = "1.19.2"
 val simpleConfigApiVersion = "1.0.0"
 val simpleConfigVersion = "1.0.+"
 repositories {
-    maven("https://maven.pkg.github.com/endorh/simpleconfig") {
+    maven("https://maven.pkg.github.com/endorh/simple-config") {
         name = "SimpleConfig"
     }
 }
@@ -39,5 +39,5 @@ dependencies {
 
 ## More
 Coming soon... For now, you can check the
-[`endorh.simpleconfig.demo`](https://github.com/endorh/simpleconfig/tree/1.19/src/main/java/endorh/simpleconfig/demo)
+[`endorh.simpleconfig.demo`](https://github.com/endorh/simple-config/tree/1.19/src/main/java/endorh/simpleconfig/demo)
 package.
