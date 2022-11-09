@@ -9,7 +9,7 @@ This has the advantage of being able to translate documentation comments, since 
 It also forces mods to have translatable config files, which doesn't necessarily force them to translate them, but enables their communities to do so.
 Whether entries are translated or not, they will all have at least a type descriptor, hinting at which values it can accept. Some entries even display suggestions in their type descriptors, as they would in the menu.
 
-![Example config file](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/config_file.png)
+![Example config file](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/config_file.png)
 
 There is a limit you can configure to how many suggestions can appear in config comments, since some entries could have thousands of suggestions (suggesting all items in the game), but in general you may want to enable line wrapping in your editor to read long type descriptors.
 
