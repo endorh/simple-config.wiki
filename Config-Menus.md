@@ -5,7 +5,7 @@ The mod list can be accessed from the main menu, under the `Mods` button.
 Additionally, Simple Config adds a button to the pause menu to access the mod list in-game.
 This can be disabled in case other mod already does it.
 
-![Pause menu](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/pause_menu.png)
+![Pause menu](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/pause_menu.png)
 
 The pause menu button looks like an anvil, the recognizable icon of Minecraft Forge, and you can configure where it appears on the menu.
 
@@ -13,7 +13,7 @@ The pause menu button looks like an anvil, the recognizable icon of Minecraft Fo
 
 The config menus consist of a single screen with a main list of entries spanning most of the window, save for a top and bottom bars, and a status bar that appears in different contexts.
 
-![Menu layout overview](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/overview.png)
+![Menu layout overview](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/overview.png)
 
 In order to fit everything in a single screen, the menu makes use of tabs to switch between config types and their categories (Navigation bar).
 Using a single screen has some benefits, like global undo history for the whole menu, until you save or discard those changes.
@@ -36,19 +36,19 @@ Using a single screen has some benefits, like global undo history for the whole 
 ## Search Bar
 Another benefit of having a single screen menu is being able to search in all categories at once by using the search bar.
 
-![Search bar layout](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/search_bar.png)
+![Search bar layout](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/search_bar.png)
 
 The search bar can be opened by pressing `Ctrl + F`, as you probably expect, and also using the button found at the top left corner of the menu.
 
 ## Action toolbar
-![Action toolbar](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/action_toolbar.png)
+![Action toolbar](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/action_toolbar.png)
 
 To the right of the search button is the file edit button, which will let you open the local [[config file|Config Files]] in your preferred editor. If you're the kind of person who prefers editing a text file rather than using a menu, you may be interested in the [[config commands|Config Commands]] instead.
 
 The undo/redo buttons work as you'd expect, but you may also use `Ctrl+Z` and `Ctrl+Y` (customizable) instead. In fact, most of the actions have associated keyboard shortcuts you can conveniently find in the Controls dialog found at the bottom right corner of the menu.
 
 ## Navigation toolbar
-![Navigation toolbar](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/navigation_toolbar.png)
+![Navigation toolbar](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/navigation_toolbar.png)
 
 Minecraft Forge supports 3 types of configuration files:
 * **Client configuration**, for your local Minecraft game (called client), specific to each player. The configuration files are stored under the `config` folder of your Minecraft installation/profile folder.
@@ -74,7 +74,7 @@ For server config commands to work for mods not using the Simple Config API, the
 By default, Simple Config will provide config menus to all mods lacking one. You should only need to change this if a certain mod appears to be incompatible with Simple Config. If you find any mod incompatibilities, please report them at the [issue tracker](https://github.com/endorh/simpleconfig/issues).
 
 ## Preset toolbar
-![Preset toolbar](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/preset_toolbar.png)
+![Preset toolbar](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/preset_toolbar.png)
 
 Simple Config supports a powerful preset system. You may save your current configuration for a given mod and config type as a config preset, and apply it later. To save a config preset, simply type its name in the preset bar and press the save button. To load a saved preset, select it from the dropdown and press the load button. If you have trouble finding your preset in the dropdown, try clearing its query, as it'll filter the shown results to match what you type.
 
@@ -85,7 +85,7 @@ Each preset is saved as a single YAML file under the `config/presets` folder, bu
 Presets saved in the server will appear besides local presets in the dropdown, using a distinct icon.
 
 ## Selecting entries
-![Entry selection showcase](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/selection.png)
+![Entry selection showcase](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/selection.png)
 
 A great feature of config menus is selecting config entries, by using the checkboxes that appear in the left margin as you hover them.
 
@@ -103,7 +103,7 @@ This also applies to expanding and collapsing groups, just drag the mouse to exp
 Selecting or deselecting a group of entries will select/deselect all of its children. In other words, a group of entries is considered selected when all its children are.
 
 ## Edited entries and errors
-![Edited entries and errors](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/errors_and_edited.png)
+![Edited entries and errors](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/errors_and_edited.png)
 
 As you edit some entries, you'll notice that edited entries and their parents have their names highlighted and displayed in cursive. This can help you find changes you've made.
 
@@ -115,10 +115,10 @@ While annoying, this status bar is there to help you locate the pending errors i
 
 ***
 
-![Reset button](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/reset.png)
+![Reset button](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/reset.png)
 If you can't find a way to fix a specific error, usually pressing the reset button at the right of the entry will most likely fix the error (if it doesn't it's a bug of the mod you're editing). Don't worry about resetting the value, since you can easily undo this, just as any action.
 
-![Restore button](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/restore.png)
+![Restore button](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/restore.png)
 Alternatively, another way to probably get back onto a non error state for the entry is holding the `Alt` key, which will turn the reset button into a restore button, to discard all changes made to that entry, which is similar to undoing everything, but just for that entry.
 
 ## Config Hotkeys
@@ -128,7 +128,7 @@ By holding the `Ctrl` key, the reset buttons to the right of all entries will tu
 
 Clicking any of them will create a new config hotkey, and enter the hotkey edit mode.
 
-![Hotkey edit mode](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/edit_hotkey.png)
+![Hotkey edit mode](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/edit_hotkey.png)
 
 While editing a config hotkey, the top and bottom bars of the menu will turn blueish. Additionally, the preset button will be replaced by a hotkey button to assign the edited hotkey, and the screen title will become editable, holding the hotkey name.
 
@@ -145,7 +145,7 @@ You may have also noticed that once you save a hotkey, the entries it affects ar
 While this is a great benefit, it means you can't just have a dedicated button beside each entry to edit its hotkey. Instead, to edit existing hotkeys, you can use the much more powerful Hotkey menu, which is opened using the top right corner button.
 
 ## Hotkey Menu
-![Hotkey menu layout](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/hotkey_menu.png)
+![Hotkey menu layout](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/hotkey_menu.png)
 
 Within the hotkey menu, config hotkeys can be organized into a tree. The top left controls let you create and remove hotkeys and hotkey groups without leaving the menu.
 
@@ -163,7 +163,7 @@ That's right, you can save and load hotkey groups, works just like presets do. Y
 ## Advanced Hotkey Settings
 You may have noticed the weird-looking and very saturated buttons besides hotkey buttons. Those buttons let you open the advanced settings for their hotkey, while also allowing you to quickly observe all the settings at a glance, if you ever train your eye to recognize all the tiny icons.
 
-![Advanced hotkey settings dialog](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/advanced_hotkey_options.png)
+![Advanced hotkey settings dialog](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/advanced_hotkey_options.png)
 
 These options are related to how is the hotkey detected, and let you create complex key mappings, for example having hotkeys trigger on release of their keys, but only if no other hotkeys were triggered by the whole combination.
 
@@ -178,14 +178,14 @@ Since Simple Config allows authorized players to edit server configuration, what
 
 The solution to this problems was remote and external change detection. Config menus can detect when the configuration they are editing has been updated by other means (either another player in the same server, a modification of the config files, or even mods themselves tweaking their own config entries (which is a bad practice, but hey, it has its use cases).
 
-![External change detection](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/external_changes_preview.png)
+![External change detection](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/external_changes_preview.png)
 
 Once external changes have been detected, the status bar will notify you of that fact, helping you find the affected entries, just as it can help you find errors. Additionally, entries with conflicting external changes will be marked with an orange merge icon on their right margin.
 
 Pressing that orange icon will let you quickly preview the external changes, and accept them if you wish. Accepted external changes still display a merge icon in the margin, but now a green one. If you don't accept external changes, you'll overwrite them. The main logic of the menu doesn't change. Once you click the save button, everything that is displayed will be saved as you see it. Being able to accept external changes is just a nice feature to avoid stepping on other player's or your own changes.
 
 ## Confirmation dialogs
-![Confirm discard](https://github.com/endorh/simpleconfig/blob/1.19/wiki/images/confirm_discard.png)
+![Confirm discard](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/confirm_discard.png)
 
 All irreversible actions (and some reversible ones) will prompt you with a confirmation dialog so you don't have to experience sour surprises.
 However, if you're an experienced user and the confirmations get in your way, it's possible to disable each of them individually.
