@@ -1,9 +1,10 @@
 **[[Home]]**
 * **[[Guide for Players]]**
   * **[[Config Menus]]**
+  * **[[Config Types]]**
+  * **[[Config Permissions]]**
   * **[[Config Commands]]**
   * **[[Config Files]]**
-  * **[[Config Permissions]]**
 * **[[Guide for Mod Developers]]**
   * **[[Adding as a Dependency]]**
   * **[[Java API]]**
