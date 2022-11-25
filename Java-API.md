@@ -1,6 +1,6 @@
 *If you're using Kotlin in your mod, it's highly advised you use instead the [[Kotlin API]], which is easier and safer to use*
 
-The Simple Config API lets you define 3 config files per mod (one per [[Config Type]]). The first thing you should do is decide which types of config you're going to need (probably only *client*, *server* or both).
+The Simple Config API lets you define 3 config files per mod (one per [[config type|Config Types]]). The first thing you should do is decide which types of config you're going to need (probably only *client*, *server* or both).
 
 To define config files, Simple Config exposes a [builder API](https://en.wikipedia.org/wiki/Builder_pattern), and lets you specify a class that will be *bound* automatically to your config file (in more detail below).
 
