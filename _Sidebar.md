@@ -9,11 +9,12 @@
   * **[[Adding as a Dependency]]**
   * **[[Java API]]**
   * **[[Kotlin API]]**
-  * **[[Features for Developers]]**
   * **[[Entry Types]]**
     * **[[Advanced Entry Types]]**
     * **[[Custom Entry Types]]**
+  * **[[Entry Tags]]**
+  * **[[Baking Tricks]]**
   * **[[Customization]]**
-  * **[[Contributing]]**
 * **[[Translating Config Menus]]**
+* **[[Contributing]]**
 * **[[Roadmap and Known Issues]]**
