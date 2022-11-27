@@ -35,7 +35,7 @@ To define an enum entry, you can use
 
 It's a common pattern creating enum classes specifically for certain config options. This is done even by Minecraft itself (look for the `GraphicsStatus` or `CloudStatus` classes for instance).
 
-By default, enum values display with their name. To change this, you may either implement the `TranslatedEnum` interface in your enum class, or use the automatically mapped translation keys for your enum class, which are
+By default, enum values display with their name. To change this, you may either implement the [`TranslatedEnum`](https://github.com/endorh/simple-config/blob/1.19/src/api/java/endorh/simpleconfig/api/entry/EnumEntryBuilder.java#L28) interface in your enum class, or use the automatically mapped translation keys for your enum class, which are
 - `<modid>.config.enum.<enum_class_name>.<enum_value_name>` for the enum value names.
 - `<modid>.config.enum.<enum_class_name>.<enum_value_name>:help` for the tooltip of each value (optional, may include `\n` newlines)
 
