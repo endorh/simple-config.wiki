@@ -1,43 +1,19 @@
 Simple Config can automatically wrap other mods' config files and provide them with config menus and commands, as long as they use Forge's Config API.
 However, you may instead use the Simple Config API directly to define your config menus.
 
-## Usage
-To use the Simple Config API, add the following dependencies and repository to your `build.gradle` script:
+If that is the case, you may be interested in the following topics:
+* [[Adding as a Dependency]]
+* [[Java API]]
+* [[Kotlin API]]
+* [[Entry Types]]
+  * [[Advanced Entry Types]]
+  * [[Custom Entry Types]]
+* [[Entry Tags]]
+* [[Baking Tricks]]
+* [[Customization]]
+* [[Translating Config Menus]]
 
-```Groovy
-def mcVersion = "1.19.2"
-def simpleConfigApiVersion = "1.0.0",
-    simpleConfigVersion = "1.0.+"
-repositories {
-    maven {
-        url = uri("https://maven.pkg.github.com/endorh/simple-config")
-        name = "SimpleConfig"
-    }
-}
-dependencies {
-    compileOnly "endorh.simpleconfig:simpleconfig-$mcVersion-api:$simpleConfigApiVersion"
-    runtimeOnly fg.deobf("endorh.simpleconfig:simpleconfig-$mcVersion:$simpleConfigVersion")
-}
-```
-
-Or, if you're using the Kotlin DSL:
-
-```Kotlin
-val mcVersion = "1.19.2"
-val simpleConfigApiVersion = "1.0.0"
-val simpleConfigVersion = "1.0.+"
-repositories {
-    maven("https://maven.pkg.github.com/endorh/simple-config") {
-        name = "SimpleConfig"
-    }
-}
-dependencies {
-    compileOnly("endorh.simpleconfig:simpleconfig-$mcVersion-api:$simpleConfigApiVersion")
-    runtimeOnly(fg.deobf("endorh.simpleconfig:simpleconfig-$mcVersion:$simpleConfigVersion"))
-}
-```
-
-## More
-Coming soon... For now, you can check the
-[`endorh.simpleconfig.demo`](https://github.com/endorh/simple-config/tree/1.19/src/main/java/endorh/simpleconfig/demo)
-package.
+## Samples
+Simple Config has a few demos:
+- [`DemoConfigCategory`](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/demo/DemoConfigCategory.java#L55), a commented demo config category showcasing the Java API
+- [`ClientKonfig`](https://github.com/endorh/simple-config/blob/1.19/kotlinTest/src/main/kotlin/endorh/simplekonfig/konfig/ClientKonfig.kt), a basic showcase of the Kotlin API
