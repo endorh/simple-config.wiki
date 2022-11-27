@@ -5,6 +5,8 @@
   * **[[Config Permissions]]**
   * **[[Config Commands]]**
   * **[[Config Files]]**
+  * **[[Config Presets]]**
+  * **[[Config Hotkeys]]**
 * **[[Guide for Mod Developers]]**
   * **[[Adding as a Dependency]]**
   * **[[Java API]]**
@@ -14,5 +16,6 @@
     * **[[Custom Entry Types]]**
   * **[[Entry Tags]]**
   * **[[Baking Tricks]]**
+  * **[[Default Presets/Hotkeys]]**
   * **[[Customization]]**
 * **[[Translating Config Menus]]**
