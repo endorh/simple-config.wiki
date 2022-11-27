@@ -53,3 +53,10 @@ Available hotkey actions depend on the entry type.
 At the moment, there are no special actions for complex types, like lists/maps/pairs.
 
 In the future, the hotkey action system may be redesigned to support even more flexible custom expressions/scripts.
+
+## Where are hotkeys saved?
+Your config hotkeys are stored in the `simpleconfig-hotkeys.yaml` file, under the `config` folder of the game directory.
+
+This file is not meant for manual editing, as the YAML tags it uses to serialize hotkey actions are not documented, and syntax errors can potentially destroy (overwrite) any saved hotkeys. However, if you really know what you're doing, or as long as you only cut and paste stuff around the file, nothing stops you from manually editing this file.
+
+Saved hotkey groups are stored in individual YAML files (using the same format, not meant for manual editing), under the `config/saved-hotkeys` folder of the game directory. Config Hotkeys stored in a remote server are stored under the `serverconfig/saved-hotkeys` directory.
