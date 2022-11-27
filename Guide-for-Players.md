@@ -3,6 +3,8 @@ If you're a player, you might be interested in using Simple Config to automatica
 
 In that case, you may be interested in learning about the following topics:
 * [[Config Menus]]
+* [[Config Types]]
+* [[Config Permissions]]
 * [[Config Commands]]
 * [[Config Files]]
 
