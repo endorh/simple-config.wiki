@@ -22,4 +22,4 @@ At the moment, Simple Config only allows mod developers to tag entries, however,
 You may create custom tags, with their own icon, config comment, tooltip hint and click action, using any of the static factory methods from `EntryTag`.
 
 Entry tags also have a priority that determines how they're sorted when displayed in the menu.
-If you have any ideas for an entry tag that should be built-in, consider [[submitting an issue or a pull request|Contributing]].
+If you have any ideas for an entry tag that should be built-in, consider submitting an issue or a pull request.
