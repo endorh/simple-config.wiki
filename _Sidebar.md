@@ -16,5 +16,3 @@
   * **[[Baking Tricks]]**
   * **[[Customization]]**
 * **[[Translating Config Menus]]**
-* **[[Contributing]]**
-* **[[Roadmap and Known Issues]]**
