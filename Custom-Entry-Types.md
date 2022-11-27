@@ -37,7 +37,7 @@ This is a complex task, as you may probably want to also subclass [`TooltipListE
 > __Warning__
 > This $\color{red}{\textsf{requires compiling against the mod}}$, rather than the API, which is $\color{red}{\textsf{highly likely to break ABI}}$ whenever Simple Config releases any fixes to the UI.
 
-If you're still willing to go through that, it's recommended you instead [[submit a pull request|Contributing]] with your suggested entry type, so it becomes a part of the Simple Config API. This option is of course, limited to general data types, that do not require your mod classes. Consider if you can generalize your entry type idea to general types, which you could use for your specific problem, if that's the case.
+If you're still willing to go through that, it's recommended you instead submit a pull request with your suggested entry type, so it becomes a part of the Simple Config API. This option is of course, limited to general data types, that do not require your mod classes. Consider if you can generalize your entry type idea to general types, which you could use for your specific problem, if that's the case.
 
 If you're *really* still willing to do this, you may use some inspiration from the source for the built-in entry types:
 - The [`endorh.simpleconfig.core.entry`](https://github.com/endorh/simple-config/tree/1.19/src/main/java/endorh/simpleconfig/core/entry) package, which contains the implementation for most built-in entries, and their builders
