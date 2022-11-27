@@ -31,7 +31,8 @@ Using a single screen has some benefits, like global undo history for the whole 
   * [Advanced Hotkey Settings](#advanced-hotkey-settings)
 * [External/Remote Change Detection](#external-and-remote-change-detection)
 * [Confirmation Dialogs](#confirmation-dialogs)
-* [Moar](#moar)
+* [Tips](#tips)
+* [Read More](#read-more)
 
 ## Search Bar
 Another benefit of having a single screen menu is being able to search in all categories at once by using the search bar.
