@@ -10,14 +10,14 @@ With Simple Config you can combine entry types within lists/sets/maps/pairs/trip
 ## Custom Serializable Entry
 The `entry` factory method supports specifying a custom `ConfigEntrySerializer` implementation. If you provide a way to deserialize (and serialize, if `toString` is not suitable), you'll be able to use any type in config entries.
 
-In addition, you can implement your own `TextFormatter`, if you wish to provide some degree of syntax highlighting/writing assistance within your entry's text fields.
+In addition, you can implement your own [`TextFormatter`](https://github.com/endorh/simple-config/blob/1.19/src/api/java/endorh/simpleconfig/api/ui/TextFormatter.java), if you wish to provide some degree of syntax highlighting/writing assistance within your entry's text fields.
 
 You may take inspiration from some of Simple Config's `TextFormatter` implementations:
 - [`NumberTextFormatter`](https://github.com/endorh/simple-config/blob/1.19/src/api/java/endorh/simpleconfig/api/ui/format/NumberTextFormatter.java)
 - [`ColorTextFormatter`](https://github.com/endorh/simple-config/blob/1.19/src/api/java/endorh/simpleconfig/api/ui/format/ColorTextFormatter.java)
 - [`ResourceLocationTextFormatter`](https://github.com/endorh/simple-config/blob/1.19/src/api/java/endorh/simpleconfig/api/ui/format/ResourceLocationTextFormatter.java)
 
-You may also create a [`CharacterBasedTextFormatter`](https://github.com/endorh/simple-config/blob/1.19/src/api/java/endorh/simpleconfig/api/ui/ITextFormatter.java#L28), either with a character map of styles, or implementing `CharacterFormatter`.
+You may also create a [`CharacterBasedTextFormatter`](https://github.com/endorh/simple-config/blob/1.19/src/api/java/endorh/simpleconfig/api/ui/TextFormatter.java#L28), either with a character map of styles, or implementing `CharacterFormatter`.
 
 ***
 
