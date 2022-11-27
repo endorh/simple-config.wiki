@@ -60,3 +60,6 @@ Your config hotkeys are stored in the `simpleconfig-hotkeys.yaml` file, under th
 This file is not meant for manual editing, as the YAML tags it uses to serialize hotkey actions are not documented, and syntax errors can potentially destroy (overwrite) any saved hotkeys. However, if you really know what you're doing, or as long as you only cut and paste stuff around the file, nothing stops you from manually editing this file.
 
 Saved hotkey groups are stored in individual YAML files (using the same format, not meant for manual editing), under the `config/saved-hotkeys` folder of the game directory. Config Hotkeys stored in a remote server are stored under the `serverconfig/saved-hotkeys` directory.
+
+***
+Additionally, mods and resource packs may define default hotkey groups, that can even be enabled by default (see [[Built-in Presets/Hotkeys]]).
