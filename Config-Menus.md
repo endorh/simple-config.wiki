@@ -50,30 +50,27 @@ The undo/redo buttons work as you'd expect, but you may also use `Ctrl+Z` and `C
 ## Navigation toolbar
 ![Navigation toolbar](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/navigation_toolbar.png)
 
-Minecraft Forge supports 3 types of configuration files:
-* **Client configuration**, for your local Minecraft game (called client), specific to each player. The configuration files are stored under the `config` folder of your Minecraft installation/profile folder.
-* **Server configuration**, specific to each server. Configuration files are stored in the server's `serverconfig` folder.
-While this configuration is specific to the server, clients may need it to display things properly, so all players logged in a server receive the same copy of this file. (Singleplayer worlds are also technically servers, just running on your own game altogether, so they have server configuration)
-* **Common configuration**, which is specific to each player, and also to each server. This is the weird one, which everyone has but may be different for players and the server.
+The navigation toolbar lets you switch between the 3 types of config files (if available for the mod) (`client`/`server`/`common`).
+These types are described in the [[Config Types]] section.
 
-Simple Config menus let every player edit their own **client** and **common** configuration at any moment. Additionally, if authorized, certain players can also edit the **server** and **common** configuration of a server when logged in said server. By default, unauthorized players will be able to see the server configuration on the menu as read-only, but it is possible to hide it (for cosmetic purposes only, players still receive the server config).
+Additionally, some config menus may have several categories, which are displayed as tabs in the second row of the navigation toolbar.
+
+By default, you can switch between categories by using `Ctrl+PgDown`/`Ctrl+PgUp`, and between config types with `Alt+PgDown`/`Alt+PgUp`, but this can be changed.
+
+Simple Config menus let every player edit their own **client** and **common** configuration at any moment. Additionally, if authorized, certain players can also edit the **server** and **common** configuration of a server when logged in said server (see [[Config Permissions]]).
 
 In singleplayer worlds you can also edit the server configuration, unless you specifically unauthorize yourself, which doesn't mean much, considering you will still be able to edit the config file directly. Singleplayer worlds use the same common configuration as your client.
 
 ***
 
-By default, all operators with permission level 2 or higher will be able to edit server configs for all mods. Additionally, top level operators (level 4) are always able to edit server configs for all mods. The server owner is always able to edit the files directly as well.
-
-To set up different permissions, the Simple Config mod supports a role based rule system, which you can configure in its own server config. Create roles and assign players to them, and then set up rules allowing or denying different permissions for each role and mod. You may also create mod groups to help organize your rules. However, unless your server has such a finely grained operator hierarchy, the default rules are probably enough for you.
-
-***
-
-The common configuration is also where Simple Config allows you to configure which mods it should provide (or replace) config menus and commands.
+The common configuration is where Simple Config allows you to configure which mods it should provide (or replace) config menus and commands.
 For server config commands to work for mods not using the Simple Config API, they must be enabled in Simple Config's common config for the server.
 
 By default, Simple Config will provide config menus to all mods lacking one. You should only need to change this if a certain mod appears to be incompatible with Simple Config. If you find any mod incompatibilities, please report them at the [issue tracker](https://github.com/endorh/simpleconfig/issues).
 
 ## Preset toolbar
+*Main section: [[Config Presets]]*
+
 ![Preset toolbar](https://github.com/endorh/simpleconfig/blob/docs/wiki/images/preset_toolbar.png)
 
 Simple Config supports a powerful preset system. You may save your current configuration for a given mod and config type as a config preset, and apply it later. To save a config preset, simply type its name in the preset bar and press the save button. To load a saved preset, select it from the dropdown and press the load button. If you have trouble finding your preset in the dropdown, try clearing its query, as it'll filter the shown results to match what you type.
@@ -122,7 +119,9 @@ If you can't find a way to fix a specific error, usually pressing the reset butt
 Alternatively, another way to probably get back onto a non error state for the entry is holding the `Alt` key, which will turn the reset button into a restore button, to discard all changes made to that entry, which is similar to undoing everything, but just for that entry.
 
 ## Config Hotkeys
-Remember [config presets](#preset-toolbar)? Simple Config supports an even faster way to apply changes to your configuration, without even opening any menu.
+*Main section: [[Config Hotkeys]]*
+
+Besides config presets, Simple Config supports an even faster way to apply changes to your configuration, without even opening any menu.
 
 By holding the `Ctrl` key, the reset buttons to the right of all entries will turn into hotkey buttons.
 
@@ -194,7 +193,7 @@ If you want to reenable a dialog you disabled with its own checkbox, you may fin
 
 Some dialogs, such as the confirmation dialogs for saving/overwriting/deleting presets can only be disabled for the current session.
 
-## Moar
+## Tips
 Simple Config has many small useful features hidden in its menus. Some controls let you drag the mouse over multiple rows to broadcast actions. Lists and maps let you sort entries by dragging them with `Middle Click` (or `Alt + Left Click`). Holding modifier keys or using the right and middle clicks can affect the behavior of some buttons, such as cycling backwards in option buttons.
 
 Dropdown boxes let you search by typing just the initials of the item you're looking for (if it has multiple words), text controls let you drag your mouse to select text (yes, you're still playing Minecraft, don't be afraid!), and the word selecting rules are actually useful (basically the same as in IntelliJ). There's also syntax highlighting and basic typing assistance (insert/skip/delete paired delimiters) for RegExp and SNBT text controls.
@@ -205,5 +204,11 @@ The entire UI is completely accessible with the keyboard. If there's any single 
 
 Many UI components display useful tooltips if you hover them, sometimes hinting at key shortcuts and related features, so a great idea is moving your mouse everywhere to see the tips you find. However, as some tips may get in the way once you know of them, you can hide some by unchecking the `Show UI tips` in the Controls dialog, which only affects tooltips for common controls that get in the way of UI visibility.
 
-## Even moar
-If you're still feeling hungry, you may want to check out the guide for [[config commands|Config Commands]].
+## Read More
+You may be interested in reading about:
+- [[Config Types]]
+- [[Config Permissions]]
+- [[Config Commands]]
+- [[Config Presets]]
+- [[Config Hotkeys]]
+- [[Config Files]]
