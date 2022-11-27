@@ -16,6 +16,6 @@
     * **[[Custom Entry Types]]**
   * **[[Entry Tags]]**
   * **[[Baking Tricks]]**
-  * **[[Default Presets/Hotkeys]]**
+  * **[[Built-in Presets/Hotkeys]]**
   * **[[Customization]]**
 * **[[Translating Config Menus]]**
