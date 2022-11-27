@@ -49,5 +49,10 @@ Whenever a player changes their language, all config files are rewritten to upda
 
 This also happens at startup, since, when config files are first created, translation keys are not yet loaded by Minecraft. Simple Config performs a second update of the config files once translation keys are loaded. This can be observed if Minecraft happens to crash before translation keys are loaded, since, on that event, config files will only have entry type hints.
 
+## Translation Debug Mode
+Simple Config has a translation debug mode, which can be enabled in its own client config, within the advanced group. This entry is not persistent, meaning you can't leave it on accidentally. Once activated, all config entries will display their translation keys in the menu, along with a status marker stating if their translation exists.
+
+This can be useful to find untranslated config entries.
+
 ## Examples
 For an example, see Simple Config's [English translations file](https://github.com/endorh/simple-config/blob/1.19/src/main/resources/assets/simpleconfig/lang/en_us.json#L83).
