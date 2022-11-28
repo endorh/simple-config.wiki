@@ -7,17 +7,38 @@ The author of this mod has decided to publish a `read:packages` only GitHub PAT 
 
 In addition, you'll have to add Simple Config as a dependency in your `mods.toml` file, to properly report missing dependencies to players, rather than crashing obscurely when running your mod without Simple Config.
 
+* [**Simple Config Artifacts**](#simple-config-artifacts)
+* [**Adding as a Dependency in `mods.toml`**](#adding-as-a-dependency-in-modstoml)
+* [**Adding the Java API as a Dependency**](#adding-the-java-api-as-a-dependency)
+* [**Adding the Kotlin API as a Dependency**](#adding-the-kotlin-api-as-a-dependency)
+
 ## Simple Config Artifacts
 Simple Configs publishes 3 different artifacts:
 * **Simple Config API**: the [[Java API]] for Simple Config, which includes a reduced set of interfaces you need to define your config files.
 * **Simple Konfig API**: the [[Kotlin API]] for Simple Config. You should use this instead of the Java API if you're using Kotlin in your mod.
 * **Simple Config**: the mod itself. You'll need this artifact at runtime to actually create the config files/menus.
 
+Each artifact contains those above them, that is. The Kotlin API includes the Java API (as it's just an extension of it), and the mod includes both APIs (although never loads the Kotlin API, unless a mod using Kotlin does, since Simple Config doesn't assume Kotlin is available).
+
+This means you should only compile against one of the 3 artifacts. You'll need however the mod artifact at runtime.
+
 ***
 
-While possible, you shouldn't compile against the mod itself, rather than the API, to keep backwards ABI compatibility.
+While possible, you shouldn't compile against the mod itself, rather than the API, to keep backwards ABI compatibility. If you must, please specify a strict version number, up to the minor version in your `mods.toml` so players don't get hard to trace errors due to ABI mismatch.
 
-## Adding the Java API as a dependency
+## Adding as a Dependency in `mods.toml`
+Replacing `yourmodid` by your mod ID, you can include the following declaration at the end of your `mods.toml` file:
+
+```Toml
+[[dependencies.yourmodid]]
+    modId="simpleconfig"
+    versionRange="[1.0,2.0)"
+    mandatory=true
+    ordering="NONE"
+    side="BOTH"
+```
+
+## Adding the Java API as a Dependency
 
 <details><summary>Using Groovy Gradle (<code>build.gradle</code>)</summary>
 
@@ -86,7 +107,7 @@ dependencies {
 ```
 </details>
 
-## Include the Kotlin API as a dependency
+## Adding the Kotlin API as a Dependency
 
 <details><summary>Using Groovy Gradle (<code>build.gradle</code>)</summary>
 
@@ -154,15 +175,3 @@ dependencies {
 }
 ```
 </details>
-
-## Adding as a dependency in `mods.toml`
-Replacing `yourmodid` by your mod ID, you can include the following declaration at the end of your `mods.toml` file:
-
-```Toml
-[[dependencies.yourmodid]]
-    modId="simpleconfig"
-    versionRange="[1.0,2.0)"
-    mandatory=true
-    ordering="NONE"
-    side="BOTH"
-```
