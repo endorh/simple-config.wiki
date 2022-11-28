@@ -7,6 +7,7 @@ Besides [[Basic Entry Types|Entry Types]], Simple Config provide a few useful co
 - [**Pairs** & **Triples**](#Pairs--Triples)
 - [**Bean Entries**](#bean-entries-java-only) (Java only)
 - [**Data Class Entries**](#data-class-entries-kotlin-only) (Kotlin only)
+- [**Captioned Entries**](#captioned-entries)
 
 Additionally, you may be interested in how you could define your own [[Custom Entry Types]].
 
@@ -15,7 +16,17 @@ Lists are the most simple composite type. In Simple Config, list entries can con
 - `list(entry)` creates a list of the type passed as `entry`, and defaults to an empty list
 - `list(entry, defaultValue)` likewise, but with an explicit default value
 
-For example, to create a list of strings, defaulting to `["a", "b", "c"]` you could use `list(string(""), asList("a", "b", "c"))`.
+Players will be able to easily insert/delete/drag list elements around.
+
+For example, to create a list of colors, defaulting to `[Color.RED, Color.GREEN, Color.BLUE]` you could use `list(color(Color.GRAY), asList(Color.RED, Color.GREEN, Color.BLUE))`. New elements added to the list will default to `Color.GRAY`, as specified for the inner entry.
+
+![Color List Entry](https://github.com/endorh/simple-config/blob/docs/wiki/images/entries/list_color.png?raw=true)
+
+As another example, to create a list of lists of sliders between 0 and 1, you could use `list(list(number(0F).range(0, 10).slider(), asList(0F, 1F)), asList(asList(0F, 0.1F), asList(0.2F, 0.3F)))`. In this case, there are multiple default values. The outer is the default value for the entry itself, the second is the default value for new lists added to the entry, and the first is the default value for sliders added to inner lists.
+
+![List of Lists](https://github.com/endorh/simple-config/blob/docs/wiki/images/entries/list_list_slider.png?raw=true)
+
+***
 
 There are also some *legacy* type-specific list types, but you should always prefer general lists:
 - `stringList(defaultValue)`
@@ -42,7 +53,11 @@ Map entries depend on two types of entries, key entries and value entries. They 
 - `map(entry)` defaults to `string("")` keys, and an empty default value
 - `map(entry, defaultValue)` defaults to `string("")` keys, with an explicit default value
 
-Maps have an additional restriction on key entry types, they must implement `AtomicEntryBuilder`. This only excludes other collection types, that is, you cannot use lists/sets/maps/pair lists as keys in map entries, since there'd be no easy way to display this in a graphical interface. This limitation doesn't apply to value entry types.
+![Map from strings to strings](https://github.com/endorh/simple-config/blob/docs/wiki/images/entries/map_string.png?raw=true)
+
+Maps have an additional restriction on key entry types, they must implement `AtomicEntryBuilder`. This only excludes other collection types, that is, you cannot use lists/sets/maps/pair lists as keys in map entries, since there'd be no easy way to display this in a graphical interface. This limitation doesn't apply to value entry types, for example, you can create nested maps.
+
+![Map from strings to maps from strings to integers](https://github.com/endorh/simple-config/blob/docs/wiki/images/entries/map_map.png?raw=true)
 
 By default, maps do not necessarily preserve their order, but you may request that they do by using the `linked` method on them, so they use `LinkedHashMap`s instead and serialize to YAML sorted maps.
 
@@ -51,7 +66,9 @@ Pair lists are exactly like maps, but allowing duplicate keys, and preserving th
 - `pairList(keyEntry, valueEntry)` creates a pair list with types of `keyEntry` and `valueEntry`, and defaults to an empty list
 - `pairList(keyEntry, valueEntry, defaultValue)` likewise, but with an explicit default value
 
-As in maps, key entry types must implement `AtomicEntryBuilder`.
+As in maps, key entry types must implement `AtomicEntryBuilder`, that is, they can't be *collection* entries.
+
+![Instruction list](https://github.com/endorh/simple-config/blob/docs/wiki/images/entries/pair_list.png?raw=true)
 
 ## Pairs & Triples
 Another form of composite type are pair and triple entries:
@@ -64,6 +81,8 @@ As with maps, all inner entry types must implement `AtomicEntryBuilder`, so pair
 
 The `Pair` and `Triple` classes used are from the `org.apache.commons.lang3.tuple` package, although the Kotlin API does some effort to translate them to Kotlin types under the hood, when used from Kotlin.
 
+![Triple and pair entries](https://github.com/endorh/simple-config/blob/docs/wiki/images/entries/pair_triple.png?raw=true)
+
 ## Bean Entries (Java only)
 *If you're using Kotlin, see [data class entries](#data-class-entries-kotlin-only)*
 
@@ -71,6 +90,8 @@ Bean entries let you create your own compound groups of entries. This is special
 - `bean(defaultValue)` creates a bean entry
 
 However, you'll now need to use the `add` methods of the returned builder to map bean properties to entries. This behaves just as if you were defining a config group.
+
+![Bean entry](https://github.com/endorh/simple-config/blob/docs/wiki/images/entries/bean.png?raw=true)
 
 ## Data Class Entries (Kotlin only)
 *If you're using Java, see [bean entries](#bean-entries-java-only)*
@@ -89,3 +110,18 @@ Inside the `binding` lambda, you'll need to call the `bind` method (until Kotlin
 ```
 
 This is safer than bean entries, as you cannot misspell or bind the wrong entry type to data class properties.
+
+## Captioned Entries
+It is possible to attach a caption entry to all collection (list/set/map/pair list) and bean/data class entries, by using the `caption` factory method, or the `caption` method of bean/data class entry builders.
+
+Caption entries are displayed in the title of the host entry, to make use of the physical space left. As such, they need to implement the `AtomicEntryBuilder` interface.
+
+In collection entries, attaching a caption to the entry will produce an entry of type `Pair<CaptionType, EntryType>` where `CaptionType` is the type of the entry added as caption, and `EntryType` is the type of the original entry.
+
+![List of lists of colors with color captions](https://github.com/endorh/simple-config/blob/docs/wiki/images/entries/list_list_color_captions.png?raw=true)
+
+In the Java API, it's possible to define separate backing fields for the caption and the collection entry, by using the `captionField`/`collectionField` methods of the entry builder. With the Kotlin API, you can simply define a `baked` property for them instead.
+
+For bean/data class entries, the caption entry is just one more of the subentries, and it'll be bound with the property you provide to the `caption` method.
+
+This is only intended for entries for which there's a natural meaning for the caption entry, such as a master volume slider as the caption of a map of volume sliders, or the name/ID of a bean entry. Do not abuse it in situations where players will have doubts of what the caption does.
