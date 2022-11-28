@@ -101,11 +101,11 @@ Data class entries let you create your own compound groups of entries. This is s
 Inside the `binding` lambda, you'll need to call the `bind` method (until Kotlin supports multiple context receivers), inside which you can bind property references from your data class to entry builders. For example, you could have
 
 ```Kotlin
-   data class Data(val name: String, val age: Int)
-   val data = data(Data("Steve", 20)) { bind {
-      ::name caption string()
-      ::age by number()
-   }}
+data class Data(val name: String, val age: Int)
+val data = data(Data("Steve", 20)) { bind {
+    ::name caption string()
+    ::age by number()
+}}
 ```
 
 This is safer than bean entries, as you cannot misspell or bind the wrong entry type to data class properties.
