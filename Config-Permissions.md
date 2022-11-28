@@ -23,6 +23,8 @@ To determine a certain permission for some player, all defined rules are evaluat
 
 If no rules apply, the permission is denied, albeit there're some exceptions. Top level operators (permission level 4) always have all permissions, regardless of the rules.
 
+![Permissions Menu](https://github.com/endorh/simple-config/blob/docs/wiki/images/server_rules.png?raw=true)
+
 ### Mod groups
 Config and preset permissions can be specific to mods, that is, you can allow some players to edit server configs only for some mods. This is done by specifying the mod ID in the rules. If you really want to fine-tune the permissions so much, you can define also mod groups, to reference multiple mods from a single rule. Mod groups can be defined either with a whitelist or a blacklist of mod IDs.
 
