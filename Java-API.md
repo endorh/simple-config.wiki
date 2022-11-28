@@ -1,4 +1,4 @@
-*If you're using Kotlin in your mod, it's highly advised you use instead the [[Kotlin API]], which is easier and safer to use*
+*If you're using Kotlin in your mod, it's highly recommended you use the [[Kotlin API]] instead, as it's easier and safer to use*
 
 The Simple Config API lets you define 3 config files per mod (one per [[config type|Config Types]]). The first thing you should do is decide which types of config you're going to need (probably only *client*, *server* or both).
 
@@ -6,7 +6,15 @@ To define config files, Simple Config exposes a [builder API](https://en.wikiped
 
 Config files consist of an ordered set of entries, which may be organized in categories (each with their own tab in the menu) and groups (which may contain subgroups without any limitation).
 
-## Declaring a config file
+* [**Declaring a Config File**](#declaring-a-config-file)
+* [**Config Entries**](#config-entries)
+* [**Backing Fields**](#backing-fields)
+* [**Translations & Comments**](#translations--comments)
+* [**Errors & Tooltips**](#errors--tooltips)
+* [**Demo**](#demo)
+* [Declarative API](#declarative-api)
+
+## Declaring a Config File
 It is recommended you create a class for each of your config files (for instance, `ClientConfig` or `ServerConfig`). Inside that class, create a static method named `register` (or however you wish), and make sure to call this method from the constructor of your mod.
 
 In the case of the client config, you may need to make this call through a `DistExecutor`, to ensure you only declare the client config on the client side
@@ -88,13 +96,24 @@ And, since Simple Config automatically does the heavy lifting of updating all ba
 Simple Config will look for static fields with the same name as your config entries in the class you've passed as argument to the `config` method at the beginning of this page.
 Similarly, it will look for inner static classes with the same name of your config categories/groups, and match their fields with the entries of the respective category/group.
 
-Declaring backing fields for a config is a delicate step, as they must match the names and types of their entries. However, Simple Config can help you make it less stressful.
-The Simple Config API defines the `@Bind` annotation, which does... *absolutely nothing* (it just marks fields/classes, that's what annotations do).
-
-However, when you declare a config file with a bound class, and it contains any fields/inner static classes annotated with `@Bind`, if they do not match the name of a config entry/category/group, a detailed exception will be thrown at load time to help you find the misspelling.
+Declaring backing fields for a config is a delicate step, as they must match the names and types of their entries.
+The Simple Config API defines the `@Bind` annotation, which marks fields and inner static classes which are expected to match a config entry/category/group, so a detailed exception can be thrown at load time if they do not.
 Using `@Bind` annotations is completely optional, but advised.
 
 Likewise, fields that do not match their entry types will also throw a load time exception that should help you locate the problem.
+
+```Java
+public class ClientConfig {
+    static void build() {
+        config("yourmodid", SimpleConfig.Type.CLIENT, ClientConfig.class)
+          .add("sample_entry", string(""))
+          .buildAndRegister();
+    }
+    
+    // The @Bind annotation is optional
+    @Bind public static String sample_entry;
+}
+```
 
 ## Translations & Comments
 You may notice there are no methods in the entry builder types to specify translations or comments for users to understand what the entry does.
@@ -141,3 +160,12 @@ The demo also explains advanced features like *baking methods* and *secondary/tr
 You may also take inspiration from config files of existing mods using the Simple Config API, like Aerobatic Elytra's
 [client](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/java/endorh/aerobaticelytra/client/config/ClientConfig.java#L20) and 
 [server](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/java/endorh/aerobaticelytra/common/config/Config.java#L18) configs.
+
+***
+
+## Declarative API
+There's also a declarative API based purely in annotations, but it is very limited, and so it's not encouraged.
+
+If you *really* want to see how it looks you may see Simple Config's [demo server category](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/demo/DemoServerCategory.java), which is defined using this API.
+
+The source for these annotations is in the [`endorh.simpleconfig.api.annotation`](https://github.com/endorh/simple-config/tree/1.19/src/api/java/endorh/simpleconfig/api/annotation) package.
