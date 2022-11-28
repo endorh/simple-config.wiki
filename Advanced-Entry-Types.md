@@ -5,8 +5,7 @@ Besides [[Basic Entry Types|Entry Types]], Simple Config provide a few useful co
 - [**Maps**](#Maps)
 - [**Pair Lists**](#Pair-Lists) (non-unique maps)
 - [**Pairs** & **Triples**](#Pairs--Triples)
-- [**Bean Entries**](#bean-entries-java-only) (Java only)
-- [**Data Class Entries**](#data-class-entries-kotlin-only) (Kotlin only)
+- [**Bean Entries**](#bean-entries-java-only) (Java) / [**Data Class Entries**](#data-class-entries-kotlin-only) (Kotlin)
 - [**Captioned Entries**](#captioned-entries)
 
 Additionally, you may be interested in how you could define your own [[Custom Entry Types]].
