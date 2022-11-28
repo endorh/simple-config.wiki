@@ -7,6 +7,7 @@ For mods written in Kotlin, Simple Config provides a much cleaner API using Kotl
 * [**Declaring Categories/Groups**](#declaring-categories-groups)
 * [**General Tips**](#general-tips)
 * [**Data Class Entries**](#data-class-entries)
+* [**Common features with the Java API**](#common-features-with-the-java-api)
 * [**Demo**](#demo)
 
 ## Declaring Config Files
@@ -114,6 +115,13 @@ Bound properties take their default value from the default value of the data cla
 To bind entries to properties, you call `bind` within the lambda argument of the `data` factory method, and perform a series of infix calls to `by` and `caption` (only one property can be caption) on property references. These calls are type-safe, and also make sure you can't misspell property names, as you could in the Java API.
 
 Once [multiple context receivers](https://github.com/Kotlin/KEEP/blob/master/proposals/context-receivers.md) become a stable Kotlin feature, the `bind` call will be unnecessary, and you'll be able to access property references and the infix calls directly within the lambda.
+
+## Common features with the Java API
+The entry builders used by the Kotlin API are the same as those of the Java API. As such, some features are identical:
+- [Translations and Comments](https://github.com/endorh/simple-config/wiki/Java-API#translations--comments) Simple Config automatically assigns translation keys for entries, based on their path (see [[Translating Config Menus]]).
+- [Entry Errors/Tooltips](https://github.com/endorh/simple-config/wiki/Java-API#errors--tooltips) You may restrict entry values by using the different `error` methods, or provide value-dependent tooltips with the `tooltip` methods.
+
+Additionally, you may also be interested in the [[Entry Types]] section, which describes the different entry types provided by the API, as well as how to compose them into [[complex types|Advanced Entry Types]] or create [[custom ones|Custom Entry Types]].
 
 ## Demo
 <details><summary>Show demo</summary>
