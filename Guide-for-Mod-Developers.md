@@ -11,6 +11,7 @@ If that is the case, you may be interested in the following topics:
 * [[Entry Tags]]
 * [[Baking Tricks]]
 * [[Customization]]
+* [[Built in Presets and Hotkeys]]
 * [[Translating Config Menus]]
 
 ## Samples
