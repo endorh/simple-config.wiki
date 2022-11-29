@@ -18,7 +18,7 @@ Presets can be saved locally or remotely in a multiplayer server. To save preset
 All players connected to the server will be able to use presets saved in the server, so this is a great way to provide players of a server you manage a bunch of default settings they can use.
 
 ***
-Additionally, resource packs/mods can also provide default/built-in *read-only* presets to help make mods easier to setup initially (see [[Built-in Presets/Hotkeys]]).
+Additionally, resource packs/mods can also provide default/built-in *read-only* presets to help make mods easier to setup initially (see [[Built-in Presets and Hotkeys]]).
 
 ![Presets from the 3 existing save locations](https://github.com/endorh/simple-config/blob/docs/wiki/images/preset_types.png?raw=true)
 
