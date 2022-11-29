@@ -1,4 +1,4 @@
-Simple Config provides a few ways to create custom entry types.
+Simple Config provides a few ways to create custom [[entry types|Entry Types]].
 
 - [**Composite Entry Types**](#composite-entry-types)
 - [**Custom Serializable Entry**](#serializable-entries)
