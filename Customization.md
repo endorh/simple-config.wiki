@@ -9,6 +9,8 @@ By default, config menus are semitransparent when opened in-game. If you want to
 ## Category Icons and Colors
 Config Categories can display a colored tab button, with an optional icon. This is done with the `withColor` and `withIcon` methods in the Java API, and with constructor parameters in the Kotlin API.
 
+![Tab buttons of the Minecraft options menu](https://github.com/endorh/simple-config/blob/docs/wiki/images/minecraft_tab_buttons.png?raw=true)
+
 The config file itself also has this methods, which apply to the *default*/*fallback* category.
 If you do not like having the fallback category, simply define all entries in an explicit category.
 
@@ -23,9 +25,14 @@ Some entries let you provide custom icons, namely:
 ## Syntax Highlighting in entries
 You can define your own `TextFormatter` for serializable entries. This is explained in the [[Custom Entry Types]] section.
 
+![Compound entry](https://github.com/endorh/simple-config/blob/docs/wiki/images/entries/compound.png?raw=true)
+![Pattern entry](https://github.com/endorh/simple-config/blob/docs/wiki/images/entries/pattern.png?raw=true)
+
 ## Custom Command Root
 All config menus provided by Simple Config can be accessed with commands (see [[Config Commands]]).
 These makes the configuration for all mods, and Minecraft itself be accessible from a single root command, `/config`.
+
+![Default /config command](https://github.com/endorh/simple-config/blob/docs/wiki/images/command_config.png?raw=true)
 
 However, if you want, you may also host the config commands for your mod at another command root. To achieve this, use the `withCommandRoot` method on the config file.
 This won't prevent players from accessing the commands for your mod from the `/config` command though.
