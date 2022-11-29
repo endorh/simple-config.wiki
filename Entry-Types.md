@@ -187,3 +187,8 @@ The button may have an adjacent entry it'll use as argument for its action.
 ![Entry button entry](https://github.com/endorh/simple-config/blob/docs/wiki/images/entries/button_entry.png?raw=true)
 
 You may use these kind of entries to perform edit actions on the menu, by using the `setForGUI` methods of `SimpleConfig` objects, if you're so dedicated.
+
+***
+## Continue Reading
+* **[[Advanced Entry Types]]**
+* **[[Custom Entry Types]]**
