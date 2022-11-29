@@ -62,4 +62,4 @@ This file is not meant for manual editing, as the YAML tags it uses to serialize
 Saved hotkey groups are stored in individual YAML files (using the same format, not meant for manual editing), under the `config/saved-hotkeys` folder of the game directory. Config Hotkeys stored in a remote server are stored under the `serverconfig/saved-hotkeys` directory.
 
 ***
-Additionally, mods and resource packs may define default hotkey groups, that can even be enabled by default (see [[Built-in Presets/Hotkeys]]).
+Additionally, mods and resource packs may define default hotkey groups, that can even be enabled by default (see [[Built-in Presets and Hotkeys]]).
