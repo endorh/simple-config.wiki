@@ -20,6 +20,8 @@ All players connected to the server will be able to use presets saved in the ser
 ***
 Additionally, resource packs/mods can also provide default/built-in *read-only* presets to help make mods easier to setup initially (see [[Built-in Presets/Hotkeys]]).
 
+![Presets from the 3 existing save locations](https://github.com/endorh/simple-config/blob/docs/wiki/images/preset_types.png?raw=true)
+
 ## Partial Presets (Patches)
 When a config preset is applied, its entries are read and written over the currently edited ones.
 
