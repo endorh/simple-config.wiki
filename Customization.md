@@ -6,6 +6,10 @@ Each config category can have its own background texture. This is configured wit
 The config file itself can also have a background texture, used for all categories as default.
 By default, config menus are semitransparent when opened in-game. If you want to display the texture even when opened in-game, you may use `withSolidInGameBackground` at the config file.
 
+The background textures are tiled to fill the whole screen, as the dirt texture is used in most of Minecraft menu screens. By default, Simple Config uses the `oak_planks` texture as background. Note that textures are always darkened to improve readability.
+
+<img src="https://github.com/endorh/simple-config/blob/docs/wiki/images/oak_background.png?raw=true" alt="Default background texture" height="240px"/>
+
 ## Category Icons and Colors
 Config Categories can display a colored tab button, with an optional icon. This is done with the `withColor` and `withIcon` methods in the Java API, and with constructor parameters in the Kotlin API.
 
