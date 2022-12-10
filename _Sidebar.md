@@ -12,7 +12,7 @@
     * **[[Using as a Soft Dependency]]**
   * **[[API]]**
     * **[[Builder API]]**
-    * **[[Declarative Annotation API]]**
+    * **[[Annotation API]]**
     * **[[Kotlin API]]**
   * **[[Entry Types]]**
     * **[[Advanced Entry Types]]**
