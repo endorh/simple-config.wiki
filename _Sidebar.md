@@ -9,10 +9,11 @@
   * **[[Config Hotkeys]]**
 * **[[Guide for Mod Developers]]**
   * **[[Adding as a Dependency]]**
-  * **[[Using as a Soft Dependency]]**
-  * **[[Builder API]]**
-  * **[[Declarative Annotation API]]**
-  * **[[Kotlin API]]**
+    * **[[Using as a Soft Dependency]]**
+  * **[[API]]**
+    * **[[Builder API]]**
+    * **[[Declarative Annotation API]]**
+    * **[[Kotlin API]]**
   * **[[Entry Types]]**
     * **[[Advanced Entry Types]]**
     * **[[Custom Entry Types]]**
