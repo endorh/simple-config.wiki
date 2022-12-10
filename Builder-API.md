@@ -73,11 +73,9 @@ config("yourmodid", SimpleConfig.Type.CLIENT, ClientConfig.class)
 
 <details><summary><b>Pro tip</b></summary>
 
-You may not know this, but pressing `Ctrl+Alt+V` (by default) in IntelliJ IDEA will let you extract a variable from whatever is under your caret, even automatically replacing uses of the same expression repeated in the same scope (this action is technically called `Introduce Variable`, and you may find it in the context menu `Refactor This` that appears if you press `Ctrl+Alt+Shift+T`, along with some other useful actions).
+In case you don't know, pressing `Ctrl+Alt+V` (by default) in IntelliJ IDEA will let you extract a variable from whatever is under your caret, even automatically replacing uses of the same expression repeated in the same scope (this action is technically named `Introduce Variable`, and you may find it in the context menu `Refactor This` that appears if you press `Ctrl+Alt+Shift+T`, along with some other useful actions).
 
-You may think this *pro* tip is uncalled for, but considering you don't know the names of the builder type names for each entry type, and that some generic entry type builders in this API may have more than 8 type parameters, you **don't want** to manually write the variable declarations.
-
-*As a personal growth side note, if you have written by hand a variable declaration in Java in the last week, maybe you should consider rethinking how much you invest in increasing your productivity and learning how to use your IDE efficiently. It's your choice to make how fast you switch from unenchanted Stone to Efficiency V Netherite.*
+You may think this doesn't save you too much time, but considering you probably don't know the names of the builder types, and that some builder types can have up to 8 type parameters, guessing the variable type correctly won't be as easy as you think.
 </details>
 
 ## Backing fields
