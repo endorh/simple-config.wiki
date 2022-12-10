@@ -48,3 +48,15 @@ This method will be called to finish building the corresponding config component
 By accessing the builder API indirectly like this, you avoid loading Simple Config's classes explicitly and your mod will be able to run without Simple Config installed.
 
 Keep in mind however, that you'll need to properly initialize the baking fields of any entries declared with the builder API, since they won't be written if Simple Config is not present at runtime.
+
+## Limitations
+To be able to run without Simple Config installed, you can't use any of Simple Config's classes in your code.
+
+In particular you won't be able to use the following classes:
+- `ExtendedKeyBind` and the entire extended key bind system (you should use regular `KeyBinding`s instead)
+- `Range` (used by `range` entries, you can use `pair` entries instead)
+- `Icon` and its subclasses (in case you wanted to use it for your own GUIs)
+- `TextFormatter` and its subclasses (in case you wanted to use it for your own GUIs)
+- `Rectangle` and any other classes in the `endorh.simpleconfig.api.ui.math` package
+
+If you want to use any of this features, you should consider adding Simple Config as a full dependency.
