@@ -6,7 +6,7 @@ On top of this builder-based API, Simple Config creates two other APIs. One base
 - **[[Annotation API]]**
 - **[[Kotlin API]]**
 
-The Annotation and the Kotlin API are merely wrappers around the base Builder API, but both have full feature parity with it.
+The Annotation and the Kotlin APIs are merely wrappers around the base Builder API, but both have full feature parity with it.
 
 ## Recommendations
 For new users, it's recommended you use the [[Kotlin API]] if you have the luck of using Kotlin in your mod.
