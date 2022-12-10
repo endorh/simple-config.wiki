@@ -162,8 +162,8 @@ You may also take inspiration from config files of existing mods using the Simpl
 ***
 
 ## Declarative API
-There's also a declarative API based purely in annotations, but it is very limited, and so it's not encouraged.
+There's also a declarative and extensible API based in annotations, which has full parity with the builder API.
 
-If you *really* want to see how it looks you may see Simple Config's [demo server category](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/demo/DemoServerCategory.java), which is defined using this API.
+It's simpler to use than the builder API, because it skips the problem of binding backing fields entirely, because it creates the entries from the backing fields.
 
-The source for these annotations is in the [`endorh.simpleconfig.api.annotation`](https://github.com/endorh/simple-config/tree/1.19/src/api/java/endorh/simpleconfig/api/annotation) package.
+You can read about it in its [[own section|Annotation API]].
