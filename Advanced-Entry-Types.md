@@ -27,7 +27,8 @@ As another example, to create a list of lists of sliders between 0 and 1, you co
 
 ***
 
-There are also some *legacy* type-specific list types, but you should always prefer general lists:
+<details><summary>There are also some <em>legacy</em> type-specific list types, but you should always prefer general lists</summary>
+
 - `stringList(defaultValue)`
 - `byteList(defaultValue)`
 - `shortList(defaultValue)`
@@ -37,6 +38,8 @@ There are also some *legacy* type-specific list types, but you should always pre
 - `doubleList(defaultValue)`
 
 These type-specific list types won't let you modify the internal entries to your liking, as you could with general lists, for instance, to limit string width as in `list(string("").maxLength(20), asList("a", "b", "c"))`, so you're encouraged to always use general lists.
+
+</details>
 
 ## Sets
 Set entries are identical to list entries, just using sets. This means the order is not necessarily preserved, and entries cannot be duplicated.
