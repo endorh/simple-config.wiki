@@ -37,20 +37,20 @@ Simple Config can also automatically map enum values used in enum entries to tra
 These keys depend only on the enum type, not on the entry they're used in, so you can reuse the same enum class in multiple entries.
 
 The assigned translation keys for entry values are:
-- `<modid>.config.enum.<enum_class_name>.<enum_value_name>` for the enum values
-- `<modid>.config.enum.<enum_class_name>.<enum_value_name>:help` for the tooltip that shows when hovering the entry button, if this value is selected
-
-where `<enum_class_name>` and `<enum_value_name>` are normalized to [`snake_case`](https://en.wikipedia.org/wiki/Snake_case).
+- `<modid>.config.enum.<EnumClassName>.<ENUM_VALUE_NAME>` for the enum values
+- `<modid>.config.enum.<EnumClassName>.<ENUM_VALUE_NAME>:help` for the tooltip that shows when hovering the entry button, if this value is selected
 
 ## Bean/Data Class Entries
-Similarly, Simple Config also maps entries from Bean/Data Class types to translation keys, both under the `<modid>.config.bean` namespace.
+Similarly, Simple Config also maps entries from Bean/Data Class types to translation keys, under the `<modid>.config.bean` and `<modid>.config.data` respective namespaces.
 As with enums, these keys depend only on the bean/data class type, not on the entry they're used in, so you only need to define them once.
 
-The assigned translation keys for bean/data class properties are:
-- `<modid>.config.bean.<bean_class_name>.<property_name>` for the title of the property
-- `<modid>.config.bean.<bean_class_name>.<property_name>:help` for the tooltip of the property
+The assigned translation keys for bean properties are:
+- `<modid>.config.bean.<BeanClassName>.<property_name>` for the title of the property
+- `<modid>.config.bean.<BeanClassName>.<property_name>:help` for the tooltip of the property
 
-where `<bean_class_name>` and `<property_name>` are normalized to [`snake_case`](https://en.wikipedia.org/wiki/Snake_case).
+Likewise, the assigned translation keys for data class properties are:
+- `<modid>.config.data.<DataClassName>.<property_name>` for the title of the property
+- `<modid>.config.data.<DataClassName>.<property_name>:help` for the tooltip of the property
 
 ## Undefined Keys
 When an automatically mapped translation key is not defined, Simple Config is smart enough to not display the key as a placeholder.
