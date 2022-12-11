@@ -12,6 +12,16 @@ However, this approach has two main disadvantages:
 Regarding this last problem, you should keep in mind that the possibility of defining all these translation keys is not an obligation.
 Mod developers should not feel obliged to provide fancy titles/tooltips in their config menus.
 
+***
+
+* [**Automatic Translation Keys**](#automatic-translation-keys)
+* [**Translated Enum Entries**](#translated-enum-entries)
+* [**Bean/Data Class Entries**](#beandata-class-entries)
+* [**Undefined Keys**](#undefined-keys)
+* [**Documentation Comments**](#documentation-comments)
+* [**Translation Debug Mode**](#translation-debug-mode)
+* [**Examples**](#examples)
+
 ## Automatic Translation Keys
 For each config entry, config group and config category, the following two translation keys are defined:
 - `<modid>.config.<type>.<path>` for the title of the entry/group/category
@@ -32,6 +42,16 @@ The assigned translation keys for entry values are:
 
 where `<enum_class_name>` and `<enum_value_name>` are normalized to [`snake_case`](https://en.wikipedia.org/wiki/Snake_case).
 
+## Bean/Data Class Entries
+Similarly, Simple Config also maps entries from Bean/Data Class types to translation keys, both under the `<modid>.config.bean` namespace.
+As with enums, these keys depend only on the bean/data class type, not on the entry they're used in, so you only need to define them once.
+
+The assigned translation keys for bean/data class properties are:
+- `<modid>.config.bean.<bean_class_name>.<property_name>` for the title of the property
+- `<modid>.config.bean.<bean_class_name>.<property_name>:help` for the tooltip of the property
+
+where `<bean_class_name>` and `<property_name>` are normalized to [`snake_case`](https://en.wikipedia.org/wiki/Snake_case).
+
 ## Undefined Keys
 When an automatically mapped translation key is not defined, Simple Config is smart enough to not display the key as a placeholder.
 - For config entries/groups/categories, the entry name (as it would be used in commands) is displayed
@@ -51,6 +71,8 @@ This also happens at startup, since, when config files are first created, transl
 
 ## Translation Debug Mode
 Simple Config has a translation debug mode, which can be enabled in its own client config, within the advanced group. This entry is not persistent, meaning you can't leave it on accidentally. Once activated, all config entries will display their translation keys in the menu, along with a status marker stating if their translation exists.
+
+![Translation Debug Mode](https://github.com/endorh/simple-config/blob/docs/wiki/images/translation_debug_mode.png?raw=true)
 
 This can be useful to find untranslated config entries.
 
