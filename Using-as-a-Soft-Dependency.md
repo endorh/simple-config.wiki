@@ -4,6 +4,10 @@ Simple Config supports dependency injection to declare config files without rely
 
 By doing this, your players won't need to install Simple Config to use your mod, although they'll be restricted to your default values of all your config files.
 
+* [**Declaring a config file with `@ConfigClass`**](#declaring-a-config-file-with-configclass)
+* [**Access the builder API with dependency injection**](#access-the-builder-api-with-dependency-injection)
+* [**Limitations**](#limitations)
+
 ## Declaring a config file with `@ConfigClass`
 The easiest way to create a config file without depending on Simple Config is by using the declarative [[Annotation API]].
 
