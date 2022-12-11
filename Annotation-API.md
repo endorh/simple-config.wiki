@@ -1,5 +1,9 @@
 *If you're using Kotlin in your mod, it's highly recommended you use the [[Kotlin API]] instead, as it's easier and safer to use*
 
+*TLDR: you can instead read the commented [`DemoDeclarativeConfigCategory`](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/demo/DemoDeclarativeConfigCategory.java) included in Simple Config*
+
+***
+
 The easiest way to declare config menus in Java is with annotations on fields. This is straightforward since the entries they create are automatically bound to the fields.
 * [Declaring a Config File](#declaring-a-config-file)
 * [Creating Config Entries](#creating-config-entries)
@@ -387,3 +391,5 @@ Simple Config includes a commented sample category built with the annotation API
 - [`DemoDeclarativeConfigCategory`](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/demo/DemoDeclarativeConfigCategory.java)
 
 However, as this is only a category, which has to be joined with the others from Simple Config's own client config, it doesn't showcase how you can register an entire config file with the annotation API.
+There's also a small demo which does this:
+- [`DeclarativeJavaConfig`](https://github.com/endorh/simple-config/blob/1.19/declarativeTest/src/main/java/endorh/simpleconfig/test/DeclarativeJavaConfig.java)
