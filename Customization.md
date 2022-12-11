@@ -1,7 +1,7 @@
 There are a few customization points in Simple Config menus.
 
 ## Background texture
-Each config category can have its own background texture. This is configured with the `withBackground` method in the Java API, and as a constructor parameter in the Kotlin API.
+Each config category can have its own background texture. This is configured with the `withBackground` method in the Java API, as an argument to the `@ConfigClass` and `@Category` annotations, or as a constructor parameter in the Kotlin API.
 
 The config file itself can also have a background texture, used for all categories as default.
 By default, config menus are semitransparent when opened in-game. If you want to display the texture even when opened in-game, you may use `withSolidInGameBackground` at the config file.
@@ -11,7 +11,9 @@ The background textures are tiled to fill the whole screen, as the dirt texture 
 <img src="https://github.com/endorh/simple-config/blob/docs/wiki/images/oak_background.png?raw=true" alt="Default background texture" height="240px"/>
 
 ## Category Icons and Colors
-Config Categories can display a colored tab button, with an optional icon. This is done with the `withColor` and `withIcon` methods in the Java API, and with constructor parameters in the Kotlin API.
+Config Categories can display a colored tab button, with an optional icon. This is done with the `withColor` and `withIcon` methods in the builder API, or with constructor parameters in the Kotlin API.
+
+In the annotation API a color can be specified as an argument to the `@ConfigClass` and `@Category` annotations. For the icon, you may define a `getIcon` method returning an `Icon`, annotated with `@Bind` to provide an icon.
 
 ![Tab buttons of the Minecraft options menu](https://github.com/endorh/simple-config/blob/docs/wiki/images/minecraft_tab_buttons.png?raw=true)
 
