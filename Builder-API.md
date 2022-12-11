@@ -1,5 +1,9 @@
 *If you're using Kotlin in your mod, it's highly recommended you use the [[Kotlin API]] instead, as it's easier and safer to use*
 
+*TLDR: You can instead read the commented [`DemoConfigCategory`](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/demo/DemoConfigCategory.java) included in Simple Config*
+
+***
+
 The Simple Config API lets you define 3 config files per mod (one per [[config type|Config Types]]). The first thing you should do is decide which types of config you're going to need (probably only *client*, *server* or both).
 
 To define config files, Simple Config exposes a [builder API](https://en.wikipedia.org/wiki/Builder_pattern), and lets you specify a class that will be *bound* automatically to your config file (in more detail below).
@@ -11,8 +15,8 @@ Config files consist of an ordered set of entries, which may be organized in cat
 * [**Backing Fields**](#backing-fields)
 * [**Translations & Comments**](#translations--comments)
 * [**Errors & Tooltips**](#errors--tooltips)
-* [**Demo**](#demo)
-* [Declarative API](#declarative-api)
+* [**Samples**](#samples)
+* [**Declarative API**](#declarative-api)
 
 ## Declaring a Config File
 It is recommended you create a class for each of your config files (for instance, `ClientConfig` or `ServerConfig`). Inside that class, create a static method named `register` (or however you wish), and make sure to call this method from the constructor of your mod.
@@ -148,10 +152,10 @@ config("yourmodid", SimpleConfig.Type.CLIENT, ClientConfig.class)
   .buildAndRegister();
 ```
 
-## Demo
+## Samples
 The Simple Config mod includes a working demo category, written with the Java API, which could come in handy as inspiration.
 
-You may even read the source for this demo category [here on GitHub](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/demo/DemoConfigCategory.java#L55).
+You may read the source for this demo category [here on GitHub](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/demo/DemoConfigCategory.java#L55).
 
 The demo also explains advanced features like *baking methods* and *secondary/transformed backing fields*, which can be very useful to access config values more efficiently. It also provides examples of all the different existing [[Entry Types]].
 
@@ -162,8 +166,7 @@ You may also take inspiration from config files of existing mods using the Simpl
 ***
 
 ## Declarative API
-There's also a declarative and extensible API based in annotations, which has full parity with the builder API.
+There's also a declarative and extensible API based in annotations, which wraps the builder API in a way that makes it easier to use.
+Since it creates entries from their backing fields, the [[annotation API]] avoids entirely the problem of binding the fields.
 
-It's simpler to use than the builder API, because it skips the problem of binding backing fields entirely, because it creates the entries from the backing fields.
-
-You can read about it in its [[own section|Annotation API]].
+For its simplicity, the annotation API is the recommended one. You should only need to use the builder API when extending the annotation API.
