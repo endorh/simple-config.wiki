@@ -14,23 +14,32 @@ In addition, you'll have to add Simple Config as a dependency in your `mods.toml
 
 ## Simple Config Artifacts
 Simple Configs publishes 3 different artifacts:
-* **Simple Config API**: the [[Java API]] for Simple Config, which includes a reduced set of interfaces you need to define your config files.
+* **Simple Config API**: the Java API for Simple Config, which includes the [[builder|Builder API]] and [[annotation|Annotation API]] APIs.
 * **Simple Konfig API**: the [[Kotlin API]] for Simple Config. You should use this instead of the Java API if you're using Kotlin in your mod.
 * **Simple Config**: the mod itself. You'll need this artifact at runtime to actually create the config files/menus.
 
 Each artifact contains those above them, that is. The Kotlin API includes the Java API (as it's just an extension of it), and the mod includes both APIs (although never loads the Kotlin API, unless a mod using Kotlin does, since Simple Config doesn't assume Kotlin is available).
 
-This means you should only compile against one of the 3 artifacts. You'll need however the mod artifact at runtime.
+This means you should only compile against one of the 3 artifacts, and rely on the mod at runtime.
 
 ***
 
 While possible, you shouldn't compile against the mod itself, rather than the API, to keep backwards ABI compatibility. If you must, please specify a strict version number, up to the minor version in your `mods.toml` so players don't get hard to trace errors due to ABI mismatch.
 
+You should also not shadow the API in your jar, or at least not relocate its packages, as this would break your config files.
+Shadowing the entire mod is also a bad idea.
+
+## Minecraft Versions
+Simple Config publishes different artifacts for each major Minecraft version it supports.
+
+The artifact names include their target Minecraft version in their name.
+You can see which artifacts are available in the [packages list](https://github.com/endorh/simple-config/packages/) of this repository.
+
 ## Adding as a Dependency in `mods.toml`
-Replacing `yourmodid` by your mod ID, you can include the following declaration at the end of your `mods.toml` file:
+Replacing `<yourmodid>` by your mod ID, you can include the following declaration at the end of your `mods.toml` file:
 
 ```Toml
-[[dependencies.yourmodid]]
+[[dependencies.<yourmodid>]]
     modId="simpleconfig"
     versionRange="[1.0,2.0)"
     mandatory=true
