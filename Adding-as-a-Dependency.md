@@ -1,16 +1,12 @@
 To use Simple Config in your mod, you need to add it as a dependency in your buildscript (either `build.gradle` or `build.gradle.kts`).
 
-Simple Config is hosted as a maven artifact at this GitHub repository.
-Unfortunately, the GitHub Packages service [does not support unauthenticated read access to public maven repositories](https://github.com/orgs/community/discussions/26634) as of now, so you will need any GitHub PAT with `read:packages` permission.
-
-The author of this mod has decided to publish a `read:packages` only GitHub PAT you can use in your own builds, given the lack of involvement from GitHub in the matter. This means you may simply copy the declarations below into your buildscript to resolve the dependency.
-
-In addition, you'll have to add Simple Config as a dependency in your `mods.toml` file, to properly report missing dependencies to players, rather than crashing obscurely when running your mod without Simple Config.
+In addition, unless you want to [[use Simple Config as an optional dependency|Using as a Soft Dependency]], you'll also need to list Simple Config as a dependency in your `mods.toml` file, to properly report missing dependencies to players, rather than crashing obscurely when running your mod without Simple Config.
 
 * [**Simple Config Artifacts**](#simple-config-artifacts)
 * [**Adding as a Dependency in `mods.toml`**](#adding-as-a-dependency-in-modstoml)
-* [**Adding the Java API as a Dependency**](#adding-the-java-api-as-a-dependency)
-* [**Adding the Kotlin API as a Dependency**](#adding-the-kotlin-api-as-a-dependency)
+* [**GitHub Packages**](#github-packages)
+  * [**Adding the Java API as a Dependency**](#adding-the-java-api-as-a-dependency)
+  * [**Adding the Kotlin API as a Dependency**](#adding-the-kotlin-api-as-a-dependency)
 
 ## Simple Config Artifacts
 Simple Configs publishes 3 different artifacts:
@@ -47,7 +43,17 @@ Replacing `<yourmodid>` by your mod ID, you can include the following declaratio
     side="BOTH"
 ```
 
-## Adding the Java API as a Dependency
+This isn't necessary if you want to [[use Simple Config as an optional dependency|Using as a Soft Dependency]]. However, keep in mind that this has its own drawbacks.
+
+## GitHub Packages
+Simple Config is hosted as a maven artifact at this GitHub repository.
+Unfortunately, the GitHub Packages service [does not support unauthenticated read access to public maven repositories](https://github.com/orgs/community/discussions/26634) as of now, so you will need any GitHub PAT with `read:packages` permission.
+
+The author of this mod has decided to publish a `read:packages` only GitHub PAT you can use in your own builds, given the lack of involvement from GitHub in the matter. This means you may simply copy the declarations below into your buildscript to resolve the dependency.
+
+***
+
+### Adding the Java API as a Dependency
 
 <details><summary>Using Groovy Gradle (<code>build.gradle</code>)</summary>
 
@@ -116,7 +122,9 @@ dependencies {
 ```
 </details>
 
-## Adding the Kotlin API as a Dependency
+***
+
+### Adding the Kotlin API as a Dependency
 
 <details><summary>Using Groovy Gradle (<code>build.gradle</code>)</summary>
 
