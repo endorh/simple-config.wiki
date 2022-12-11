@@ -10,7 +10,7 @@ However, this approach has two main disadvantages:
 * The amount of translation keys can be pretty large, which may seem daunting.
 
 Regarding this last problem, you should keep in mind that the possibility of defining all these translation keys is not an obligation.
-Mod developers should not feel obliged to provide fancy titles/tooltips in your config menus.
+Mod developers should not feel obliged to provide fancy titles/tooltips in their config menus.
 
 ## Automatic Translation Keys
 For each config entry, config group and config category, the following two translation keys are defined:
