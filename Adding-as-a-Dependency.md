@@ -3,6 +3,7 @@ To use Simple Config in your mod, you need to add it as a dependency in your bui
 In addition, unless you want to [[use Simple Config as an optional dependency|Using as a Soft Dependency]], you'll also need to list Simple Config as a dependency in your `mods.toml` file, to properly report missing dependencies to players, rather than crashing obscurely when running your mod without Simple Config.
 
 * [**Simple Config Artifacts**](#simple-config-artifacts)
+* [**Minecraft Versions**](#minecraft-versions)
 * [**Adding as a Dependency in `mods.toml`**](#adding-as-a-dependency-in-modstoml)
 * [**GitHub Packages**](#github-packages)
   * [**Adding the Java API as a Dependency**](#adding-the-java-api-as-a-dependency)
