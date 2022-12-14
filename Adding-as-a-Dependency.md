@@ -9,6 +9,8 @@ In addition, unless you want to [[use Simple Config as an optional dependency|Us
   * [**Adding the Java API as a Dependency**](#adding-the-java-api-as-a-dependency)
   * [**Adding the Kotlin API as a Dependency**](#adding-the-kotlin-api-as-a-dependency)
 
+While it has some drawbacks, it's also possible to [[use the mod as a soft dependency|Using as a Soft Dependency]], allowing players to use your mod without Simple Config installed.
+
 ## Simple Config Artifacts
 Simple Configs publishes 3 different main classified artifacts:
 * `api`: the Java API for Simple Config, which includes the [[builder|Builder API]] and [[annotation|Annotation API]] APIs.
@@ -44,7 +46,7 @@ Replacing `<yourmodid>` by your mod ID, you can include the following declaratio
     side="BOTH"
 ```
 
-This isn't necessary if you want to [[use Simple Config as an optional dependency|Using as a Soft Dependency]]. However, keep in mind that this has its own drawbacks.
+This isn't necessary if you want to [[use Simple Config as an optional dependency|Using as a Soft Dependency]].
 
 ## GitHub Packages
 Simple Config is hosted as a maven artifact at this GitHub repository.
