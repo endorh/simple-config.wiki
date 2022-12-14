@@ -10,10 +10,10 @@ In addition, unless you want to [[use Simple Config as an optional dependency|Us
   * [**Adding the Kotlin API as a Dependency**](#adding-the-kotlin-api-as-a-dependency)
 
 ## Simple Config Artifacts
-Simple Configs publishes 3 different artifacts:
-* **Simple Config API**: the Java API for Simple Config, which includes the [[builder|Builder API]] and [[annotation|Annotation API]] APIs.
-* **Simple Konfig API**: the [[Kotlin API]] for Simple Config. You should use this instead of the Java API if you're using Kotlin in your mod.
-* **Simple Config**: the mod itself. You'll need this artifact at runtime to actually create the config files/menus.
+Simple Configs publishes 3 different main classified artifact:
+* `api`: the Java API for Simple Config, which includes the [[builder|Builder API]] and [[annotation|Annotation API]] APIs.
+* `kotlin-api` the [[Kotlin API]] for Simple Config. You should use this instead of the Java API if you're using Kotlin in your mod.
+* The mod itself. You'll need this artifact at runtime to actually create the config files/menus.
 
 Each artifact contains those above them, that is. The Kotlin API includes the Java API (as it's just an extension of it), and the mod includes both APIs (although never loads the Kotlin API, unless a mod using Kotlin does, since Simple Config doesn't assume Kotlin is available).
 
@@ -60,8 +60,7 @@ The author of this mod has decided to publish a `read:packages` only GitHub PAT 
 
 ```Groovy
 def mcVersion = "1.19.2"
-def simpleConfigApiVersion = "1.0.0",
-    simpleConfigVersion = "1.0.+"
+def simpleConfigVersion = "1.0.+"
 
 repositories {
     maven {
@@ -83,7 +82,7 @@ repositories {
 
 dependencies {
     // Compile against the API for stability
-    compileOnly "endorh.simpleconfig:simpleconfig-$mcVersion-api:$simpleConfigApiVersion"
+    compileOnly "endorh.simpleconfig:simpleconfig-$mcVersion:$simpleConfigVersion:api"
     // Run with the deobfuscated mod
     runtimeOnly fg.deobf("endorh.simpleconfig:simpleconfig-$mcVersion:$simpleConfigVersion")
 }
@@ -94,7 +93,6 @@ dependencies {
 
 ```Kotlin
 val mcVersion = "1.19.2"
-val simpleConfigApiVersion = "1.0.0"
 val simpleConfigVersion = "1.0.+"
 
 repositories {
@@ -116,7 +114,7 @@ repositories {
 
 dependencies {
     // Compile against the API for stability
-    compileOnly("endorh.simpleconfig:simpleconfig-$mcVersion-api:$simpleConfigApiVersion")
+    compileOnly("endorh.simpleconfig:simpleconfig-$mcVersion:$simpleConfigVersion:api")
     // Run with the deobfuscated mod
     runtimeOnly(fg.deobf("endorh.simpleconfig:simpleconfig-$mcVersion:$simpleConfigVersion"))
 }
@@ -131,8 +129,7 @@ dependencies {
 
 ```Groovy
 def mcVersion = "1.19.2"
-def simpleConfigApiVersion = "1.0.0",
-    simpleConfigVersion = "1.0.+"
+def simpleConfigVersion = "1.0.+"
 
 repositories {
     maven {
@@ -154,7 +151,7 @@ repositories {
 
 dependencies {
     // Compile against the API for stability
-    compileOnly "endorh.simpleconfig:simplekonfig-$mcVersion-api:$simpleConfigApiVersion"
+    compileOnly "endorh.simpleconfig:simpleconfig-$mcVersion:$simpleConfigVersion:kotlin-api"
     // Run with the deobfuscated mod
     runtimeOnly fg.deobf("endorh.simpleconfig:simpleconfig-$mcVersion:$simpleConfigVersion")
 }
@@ -165,7 +162,6 @@ dependencies {
 
 ```Kotlin
 val mcVersion = "1.19.2"
-val simpleConfigApiVersion = "1.0.0"
 val simpleConfigVersion = "1.0.+"
 
 repositories {
@@ -187,7 +183,7 @@ repositories {
 
 dependencies {
     // Compile against the API for stability
-    compileOnly("endorh.simpleconfig:simplekonfig-$mcVersion-api:$simpleConfigApiVersion")
+    compileOnly("endorh.simpleconfig:simpleconfig-$mcVersion:$simpleConfigVersion:kotlin-api")
     // Run with the deobfuscated mod
     runtimeOnly(fg.deobf("endorh.simpleconfig:simpleconfig-$mcVersion:$simpleConfigVersion"))
 }
