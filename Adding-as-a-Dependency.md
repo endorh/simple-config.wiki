@@ -10,7 +10,7 @@ In addition, unless you want to [[use Simple Config as an optional dependency|Us
   * [**Adding the Kotlin API as a Dependency**](#adding-the-kotlin-api-as-a-dependency)
 
 ## Simple Config Artifacts
-Simple Configs publishes 3 different main classified artifact:
+Simple Configs publishes 3 different main classified artifacts:
 * `api`: the Java API for Simple Config, which includes the [[builder|Builder API]] and [[annotation|Annotation API]] APIs.
 * `kotlin-api` the [[Kotlin API]] for Simple Config. You should use this instead of the Java API if you're using Kotlin in your mod.
 * The mod itself. You'll need this artifact at runtime to actually create the config files/menus.
