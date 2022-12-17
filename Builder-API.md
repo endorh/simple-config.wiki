@@ -1,6 +1,6 @@
 *If you're using Kotlin in your mod, it's highly recommended you use the [[Kotlin API]] instead, as it's easier and safer to use*
 
-*TLDR: You can instead read the commented [`DemoConfigCategory`](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/demo/DemoConfigCategory.java) included in Simple Config*
+*TLDR: You can instead read the commented [`DemoConfigCategory`](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/demo/DemoConfigCategory.java) included in Simple Config, if you just want to see how things work*
 
 ***
 
