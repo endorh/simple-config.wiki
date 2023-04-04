@@ -1,6 +1,10 @@
 Besides [[config menus|Config Menus]], Simple Config also allows players to modify the configuration of mods through commands.
 It also allows other mods to name their own alias for their configuration command, but you can configure all mods using the global `/config` command.
 
+> **Tip:**
+> The [smart-completion mod](https://www.curseforge.com/minecraft/mc-mods/smart-completion)
+> can be very helpful when dealing with commands with many completion options.
+
 Minecraft Forge already defines a `/config showfile` command which simply reports the path of the [[config file|Config Files]] for a given mod.
 Simple Config adds 4 additional subcommands to the `/config` command:
 * [`/config get`](#config-get) Get a configuration value
