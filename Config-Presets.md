@@ -25,7 +25,7 @@ Additionally, resource packs/mods can also provide default/built-in *read-only* 
 ## Partial Presets (Patches)
 When a config preset is applied, its entries are read and written over the currently edited ones.
 
-This means, if a config preset doesn't define all of the entries in a config file, it will only affect the ones in contains.
+This means, if a config preset doesn't define all of the entries in a config file, it will only affect the ones it contains.
 
 ![Selecting Entries](https://github.com/endorh/simple-config/blob/docs/wiki/images/selection.png?raw=true)
 
