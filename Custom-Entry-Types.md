@@ -12,7 +12,7 @@ The `entry` factory method supports specifying a custom `ConfigEntrySerializer` 
 
 In addition, you can implement your own [`TextFormatter`](https://github.com/endorh/simple-config/blob/1.19/src/api/java/endorh/simpleconfig/api/ui/TextFormatter.java), if you wish to provide some degree of syntax highlighting/writing assistance within your entry's text fields.
 
-You may take inspiration from some of Simple Config's `TextFormatter` implementations:
+You may take inspiration from or use some of Simple Config's built-in `TextFormatter` implementations:
 - [`NumberTextFormatter`](https://github.com/endorh/simple-config/blob/1.19/src/api/java/endorh/simpleconfig/api/ui/format/NumberTextFormatter.java)
 - [`ColorTextFormatter`](https://github.com/endorh/simple-config/blob/1.19/src/api/java/endorh/simpleconfig/api/ui/format/ColorTextFormatter.java)
 - [`ResourceLocationTextFormatter`](https://github.com/endorh/simple-config/blob/1.19/src/api/java/endorh/simpleconfig/api/ui/format/ResourceLocationTextFormatter.java)
@@ -28,7 +28,7 @@ The places where Simple Config defines these syntax highlighters are:
 - The [`simpleconfig-highlight`](https://github.com/endorh/simple-config/tree/1.19/src/main/resources/assets/simpleconfig/simpleconfig-highlight) resource directory, which contains default highlighting themes for the languages
 - The [mod constructor](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/SimpleConfigMod.java#L75) for Simple Config, where these two are pieced together and registered to the `LanguageManager`
 
-All Gradle configuration for ANTLR4 used by Simple Config is contained and documented in its [`simple-config.antlr-conventions.gradle.kts`](https://github.com/endorh/simple-config/blob/1.19/buildSrc/src/main/kotlin/simpleconfig.antlr-conventions.gradle.kts) script.
+All Gradle configuration for ANTLR4 used by Simple Config is contained and documented in its [`simple-config.antlr-conventions.gradle.kts`](https://github.com/endorh/simple-config/blob/1.19/buildSrc/src/main/kotlin/simpleconfig.antlr-conventions.gradle.kts) script, which may be useful if you want to setup a similar pipeline in your own project.
 
 ## Subclass `AbstractConfigEntry`
 If none of the previous options satisfy you, you could of course subclass [`AbstractConfigEntry`](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/core/AbstractConfigEntry.java) directly.
@@ -44,4 +44,4 @@ If you're *really* still willing to do this, you may use some inspiration from t
 - The [`endorh.simpleconfig.api.entry`](https://github.com/endorh/simple-config/tree/1.19/src/api/java/endorh/simpleconfig/api/entry) package, which contains the parallel builder interface hierarchy to the implementations
 - The [`endorh.simpleconfig.ui.gui.entries`](https://github.com/endorh/simple-config/tree/1.19/src/main/java/endorh/simpleconfig/ui/gui/entries) package, which contains the implementation of the parallel GUI entry classes hierarchy
 - The [`endorh.simpleconfig.ui.impl.builders`](https://github.com/endorh/simple-config/tree/1.19/src/main/java/endorh/simpleconfig/ui/impl/builders) package, which contains the (yes, yet again) parallel builder hierarchy for the GUI classes
-- The [`endorh.simpleconfig.core`](https://github.com/endorh/simple-config/tree/1.19/src/main/java/endorh/simpleconfig/core) package, which contains a few entries' implementations (like [`EntryListEntry`](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/core/EntryListEntry.java) or [`EntryMapEntry`](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/core/EntryMapEntry.java)), not within the `entry` subpackage, as well as the core classes of the Simple Config mod.
+- The [`endorh.simpleconfig.core`](https://github.com/endorh/simple-config/tree/1.19/src/main/java/endorh/simpleconfig/core) package, which contains a few entries' implementations (like [`EntryListEntry`](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/core/EntryListEntry.java) or [`EntryMapEntry`](https://github.com/endorh/simple-config/blob/1.19/src/main/java/endorh/simpleconfig/core/EntryMapEntry.java)), not within the `entry` subpackage, as well as the core classes of the Simple Config mod (yes, it's a mess, I know).
