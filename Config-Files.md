@@ -20,7 +20,7 @@ Sometimes it can happen that Minecraft crashes before it has time to load its tr
 
 If the crash is precisely caused by a config file, you may find some `.bak` backup files Forge sometimes creates in the same folder. Otherwise, a desperate solution can be deleting the file (or temporarily renaming it) so it gets regenerated with the default values (which should fix the crash, if it was really caused by the config file).
 
-If you edit the config files manually, be sure you write correct YAML. Invalid YAML will likely result in a crash, or your config being reset to its default. Use a text editor with support for YAML files, such as [Notepad++](https://notepad-plus-plus.org). Using Notepad leads to your own suffering.
+If you edit the config files manually, be sure you write correct YAML. Invalid YAML will likely result in a crash, or your config being reset to its default. Use a text editor with support for YAML files, such as [Notepad++](https://notepad-plus-plus.org), [Visual Studio Code](https://code.visualstudio.com) or an actual IDE, such as [IntelliJ IDEA](https://www.jetbrains.com/idea/).
 
 ***
 
