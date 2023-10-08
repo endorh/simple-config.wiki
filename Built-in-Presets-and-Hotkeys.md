@@ -8,7 +8,7 @@ You may think of it as providing multiple default values for your config files.
 In the case of hotkeys, it's possible to make some built-in hotkey groups enabled by default, so you can use config hotkeys as a feature.
 
 ## Built-in Presets
-Built-in presets are just preset files located in the `config-presets` resource location. In addition, similar to how sound resources are declared in a [`sounds.json`](https://minecraft.fandom.com/wiki/Sounds.json), config preset files have to be declared in a `config-presets.json` file.
+Built-in presets are just preset files located in the `config-presets` resource location. In addition, similar to how sound resources are declared in a [`sounds.json`](https://minecraft.wiki/w/Sounds.json), config preset files have to be declared in a `config-presets.json` file.
 
 This JSON file contains a map from mod IDs to maps of config types (in lowercase, i.e., `client`/`server`/`common`) to lists of preset names.
 Preset file names must be of the form `<modid>-<type>-<preset_name>.yaml`.
