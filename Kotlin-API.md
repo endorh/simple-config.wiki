@@ -1,4 +1,4 @@
-*If you can't use Kotlin in your mod, I'm afraid you'll have to use the [[Java API]]*
+*If you can't use Kotlin in your mod, I'm afraid you'll have to use the [[Builder|Builder API]] or [[Annotation|Annotation API]] APIs*
 
 For mods written in Kotlin, Simple Config provides a much cleaner API using Kotlin features.
 
